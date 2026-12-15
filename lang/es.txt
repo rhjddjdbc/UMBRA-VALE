@@ -1,0 +1,1028 @@
+# UMBRA VALE - español. Each line: the number of an English text in en.txt, a space, the translation.
+# {} takes the pieces in order; {2} the second; {2:to} its form from the @ lines below.
+1 {1:The} se revuelve contra ti.
+2 Un espectro te roza. El frío se filtra en el farol.
+3 El vaciado te golpea.
+4 Los dientes del engendro te encuentran.
+5 La mano fría de un tumulario se cierra sobre ti.
+6 El ahogado tira de ti con dedos mojados.
+7 Un reptador te muerde.
+8 El Hombre Astado te desgarra con su cornamenta.
+9 El santuario falso cierra las fauces.
+10 La espada del Rey del Túmulo cae sobre ti.
+11 La Madre de la Laguna te aplasta entre brazos fríos.
+12 Los dientes del Horadador se hunden en ti.
+13 El zorro te muerde.
+14 El jabalí te cornea.
+15 Los dientes de un lobo te encuentran.
+16 El oso te zarandea.
+17 Una cáscara sedienta te araña con manos secas.
+18 Una sanguijuela de salmuera se te prende. Te crece la sed.
+19 La sombra de Ysh te atraviesa. Tu llama se encoge.
+20 Algo te golpea.
+21 Una polilla de ceniza se estrella contra el cristal de tu farol. La llama tirita.
+22 Un espectro te hizo pedazos.
+23 Un vaciado te derribó.
+24 El engendro de Ysh te devoró.
+25 Un tumulario te llevó consigo.
+26 Los ahogados te arrastraron al fondo.
+27 Te mataron a mordiscos en la Mina de la Estrella Caída.
+28 El Hombre Astado acabó contigo.
+29 Te comió un santuario que no era un santuario.
+30 El Rey del Túmulo te dio muerte.
+31 La Madre de la Laguna te ahogó.
+32 El Horadador te devoró.
+33 Te mató un zorro. De algún modo.
+34 Un jabalí te corneó.
+35 Los lobos te dieron caza.
+36 Un oso te destrozó.
+37 Una cáscara sedienta te secó por dentro.
+38 Las sanguijuelas de salmuera te vaciaron.
+39 La sombra de Ysh te deshizo.
+40 Te derribaron.
+41 El Rey del Túmulo alza la mano. Los muertos responden.
+42 Los muertos del Rey del Túmulo te arrastraron bajo tierra.
+43 El suelo del Túmulo se enfría bajo tus pies.
+44 La Madre de la Laguna surge del agua negra.
+45 El suelo se abomba bajo tus pies.
+46 El Horadador se zambulle en la roca.
+47 La cornamenta del Hombre Astado te atraviesa.
+48 Los colmillos del jabalí te desgarran.
+49 La zarpa del oso te tumba.
+50 La espada del Rey del Túmulo muerde hondo.
+51 Las manos secas de la cáscara se cierran sobre ti.
+52 Los puños del vaciado caen sobre ti.
+53 Un tentáculo se desploma sobre ti como un árbol que cae.
+54 Un muro de agua se estrella contra ti.
+55 Manos frías como la tumba brotan del suelo.
+56 El agua negra estalla bajo tus pies.
+57 El Horadador irrumpe bajo tus pies.
+58 Algo te golpea desde abajo.
+59 La flecha se pierde en la oscuridad del pozo.
+60 La flecha cae en el estanque con un chasquido y se hunde.
+61 Tu flecha atraviesa la sombra. Solo la luz puede deshacerla. (L)
+62 Tu golpe atraviesa la sombra. Solo la luz puede deshacerla. (L)
+63 Tu flecha alcanza {1:to}.
+64 {1:The} apenas roza {2:to}. Las sombras piden hierro sepulcral o luz de estrellas.
+65 Golpeas {1:to}.
+66 El Hombre Astado te ensartó.
+67 Un jabalí a la carga te corneó.
+68 El Rey del Túmulo te abatió.
+69 El Hombre Astado baja la cornamenta. ¡Apártate!
+70 El jabalí escarba el suelo. ¡Apártate!
+71 El oso se alza sobre las patas. ¡Atrás!
+72 El Rey del Túmulo alza la espada. ¡Atrás!
+73 La llama es demasiado débil para abrir el farol. Ponte junto a un brasero encendido: su fuego pálido te prestará luz.
+74 La llama es demasiado débil para abrir el farol.
+75 El fuego pálido fluye por tu farol y deshace la sombra de Ysh.
+76 La luz deshace la sombra de Ysh.
+77 El fuego pálido fluye por tu farol abierto.
+78 Abres el farol. La luz se desborda, y los espectros retroceden.
+79 Abres el farol. La luz se desborda.
+80 El espectro se deshace como humo bajo la lluvia.
+81 El vaciado suspira y se queda quieto.
+82 El engendro revienta y desaparece.
+83 El tumulario se desmorona en un montón de huesos.
+84 El ahogado se hunde en el suelo como el agua.
+85 El reptador se enrosca y deja de moverse.
+86 La cáscara se deshace en sal y polvo.
+87 La sanguijuela revienta en salmuera.
+88 La polilla de ceniza arde y cae convertida en polvo.
+89 La sombra de Ysh se deshace en la luz como tinta en el agua.
+90 El santuario falso se estremece y muere. Deja un diente.
+91 El Hombre Astado cae sin un sonido. El hacha de Bram se le escapa de las manos con un tintineo.
+92 El Rey del Túmulo se deshace en polvo, corona incluida. Queda algo frío y brillante.
+93 La Madre de la Laguna se hunde susurrando un nombre que no conoces: Nhal. Algo negro y húmedo se le escurre de la mano y el agua se lo lleva. Queda algo frío y brillante.
+94 El Horadador se sacude una vez y se queda inmóvil. En su vientre arde algo frío.
+95 {1:The} cae. Pura costilla y sed.
+96 {1:The} cae.
+97 Tu hoja resbala sobre su piel dormida. Sus sombras mantienen el ojo cerrado. ¡Deshazlas con luz! (L)
+98 Tu hoja resbala sobre su piel dormida. El ojo está cerrado.
+99 La sombra de Ysh se desprende de él, tres veces. El ojo se cierra tras ellas. Solo la luz puede deshacerlas. (L)
+100 El ojo llora luz negra.
+101 Ysh se estremece. Las paredes se estremecen con él.
+102 Algo inmenso se encoge.
+103 La última sombra se ha deshecho. El ojo puede abrirse otra vez.
+104 Un tentáculo de Ysh te aplastó.
+105 Algo sale reptando de las paredes.
+106 Ysh inspira. La luz se inclina hacia él.
+107 El fuego pálido protege tu llama.
+108 Tu llama se estira hasta ser un hilo. El farol se apaga un poco.
+109 Se traga el fuego de un brasero. El ojo empieza a cerrarse.
+110 La urna se agrieta. Dentro ruge un río que quiere salir.
+111 El último río se libera. Nhal se retuerce en su charca menguante. Pronto tendrá que subir a respirar.
+112 La urna estalla. Un río sale rugiendo y trepa por las paredes, hacia la luz. (quedan {})
+113 Tu hoja solo corta agua. Nhal yace en lo hondo, y sus urnas lo sostienen.
+114 Tu hoja solo corta agua. Espera a que suba.
+115 Nhal grita y se sumerge. Dos ríos bajan por las paredes de vuelta a sus urnas. ¡Rómpelas otra vez!
+116 Nhal se sumerge dejando un rastro de sangre pálida.
+117 Nhal chilla como el viento sobre un pozo.
+118 La sangre pálida enturbia el estanque.
+119 Nhal se enrosca más prieto en torno a lo que le queda de agua.
+120 Nhal vuelve a hundirse en el estanque.
+121 Nhal sale a la superficie boqueando como un pez en la orilla seca. ¡Golpea ahora!
+122 Un muro de agua te aplastó en el Manantial.
+123 Nhal bebe. El aire se vuelve seco como el papel.
+124 El río que mana de la urna rota no deja que te seques.
+125 No te queda agua que quitarte.
+126 Nhal te bebió hasta la última gota.
+127 La boca se te vuelve polvo.
+128 Una sanguijuela de salmuera se desliza fuera del estanque.
+129 espectro
+130 vaciado
+131 engendro de Ysh
+132 tumulario
+133 ahogado
+134 reptador de la mina
+135 Hombre Astado
+136 santuario falso
+137 Rey del Túmulo
+138 Madre de la Laguna
+139 Horadador
+140 ciervo
+141 conejo
+142 zorro
+143 jabalí
+144 lobo
+145 oso
+146 pájaro
+147 cáscara sedienta
+148 sanguijuela de salmuera
+149 polilla de ceniza
+150 sombra de Ysh
+151 FÁCIL
+152 MEDIO
+153 DIFÍCIL
+154 LOCURA
+155 Más vigor, una llama paciente, una oscuridad más suave. La muerte sigue siendo definitiva.
+156 El valle como debía ser. La muerte es definitiva.
+157 Menos vigor, una llama hambrienta, espectros más audaces, dientes más afilados.
+158 Seis de vigor. Una llama codiciosa. Todo te da caza. Suerte.
+159 Secreto descubierto: {} ({}/{}).
+160 E
+161 SE
+162 S
+163 SO
+164 O
+165 NO
+166 N
+167 NE
+168 Modo de color: {}.
+169 Brillo {}%.
+170 El farol recuerda la luna.
+171 Recoges el sedal.
+172 Nueva tarea: {}
+173 Recibes: {} x{}.
+174 Recibes: {}.
+175 Encargo: {}. (J para tu diario)
+176 Encargo cumplido: {} ({}/{}).
+177 Tu vigor crece. (máximo {})
+178 Ahora tu farol admite más aceite.
+179 Santuarios fríos que recuerdan la llama: {}.
+180 Caronte te lleva remando por el agua negra sin decir palabra.
+181 Caronte te lleva de vuelta a la orilla.
+182 Le acercas el odre a la boca. Bebe, y bebe, y al cabo de mucho rato logra ponerse en pie.
+183 Tu odre está vacío.
+184 La oscuridad te llevó.
+185 Ysh grita sin sonido.
+186 {}   Tiempo en el valle: {} h {} min {} s
+187 Encargos {}/{}   Secretos {}/{}   Enemigos en paz {}
+188 Nhal fue abatido
+189 Nhal tiene la perla de su hija
+190 Días {}   Animales cazados {}   Peces {}   {}
+191 Días {}   Animales cazados {}   Peces {}   Piedras solares {}/5
+192 En la aldea de Umbra arde una vela en una ventana. Alguien sigue esperando.
+193 En la aldea de Umbra, una niña se sienta junto a una ventana oscura, todavía esperando.
+194 Santuario del Alba
+195 La oscuridad te roe.
+196 La oscuridad royó un farol vacío.
+197 Tu farol titila. Busca un santuario.
+198 La llama casi se ha ido. Las sombras se envalentonan.
+199 El farol se apaga. Algo en la oscuridad se da cuenta.
+200 Empuñas {1:the}. (X cambia de arma)
+201 Guardas {1:the}. (X cambia de arma)
+202 No llevas arma. Solo tus manos.
+203 {1:The} es la única arma que llevas.
+204 Empuñas {1:the}.
+205 En algún lugar muy por encima del Manantial empieza a llover.
+206 Agua salada. Solo te daría más sed.
+207 La llave gira. Un aire frío respira desde el Túmulo.
+208 Una puerta de hierro, cerrada con llave. Tobin, el sepulturero, guarda la llave del Túmulo.
+209 Una mesa puesta para dos
+210 Una piedra erguida
+211 Unas letras talladas se mueven en la piedra mientras miras. Dicen {}:{}:{}. Es exactamente el tiempo que llevas en el valle. La piedra no debería saberlo.
+212 Las cinco piedras solares se entibian. La puerta del templo se abre con un suspiro.
+213 La puerta del templo está sellada. Cinco huecos en la piedra esperan algo cálido. ({}/5)
+214 EL TEMPLO DEL ALBA
+215 La mañana es tuya. Camina adonde quieras.
+216 El altar está tibio, y vacío, y contento.
+217 Un altar frío con cinco huecos redondos.
+218 Las polillas de piedra de la estatua despliegan las alas y se inclinan ante el amuleto que llevas.
+219 La estatua de una polilla. Tiene las alas plegadas, como si esperara a alguien conocido.
+220 Desde muy abajo, una voz: DEJA DE LLAMAR. ALGUNOS INTENTAMOS DORMIR.
+221 Otra vez la voz, húmeda y lejana: ...cuando vuelva la luz... tendré tanta sed...
+222 El pozo está seco. Algo brilla allá abajo, y luego parpadea.
+223 Recoges un puñado de bayas.
+224 Leña partida, apilada para secarse. Alguien pensaba volver a por ella.
+225 Una roca redondeada por mil años de viento. Está tibia en el lado que encontró el sol.
+226 Un mojón, una piedra por cada viajero que se llevó el viento. Añades una. Parece lo justo.
+227 Un espino doblado por el viento hasta el suelo. Lleva tanto tiempo creciendo así que ha olvidado cómo erguirse.
+228 Un árbol ahogado, negro y blando como un bizcocho. Lleva muerto más tiempo del que tú llevas en el mundo.
+229 Un banco gastado. La madera está pulida donde descansaron las manos.
+230 Un estandarte descolorido. Su emblema es un ojo cerrado.
+231 La puerta está atrancada por dentro.
+232 Dentro está oscuro. Alguien está sentado allí, muy quieto.
+233 Tras el cristal arde una vela fría.
+234 El agua negra no refleja tu luz.
+235 El mar sigue, gris y paciente, más allá del borde de todo.
+236 Agua clara. Métete para beber. Con una caña podrías pescar aquí (E).
+237 El último estanque del mundo. Está muy quieto.
+238 Una piedra erguida. Duele mirar sus tallas.
+239 El suelo se acaba. Abajo solo hay más noche.
+240 La piedra está tibia y, muy débilmente, late.
+241 La columna está resbaladiza, como si sudara.
+242 El yunque de Garrick. Frío, pero no muerto.
+243 Un sarcófago de piedra. La tapa está entreabierta. Decides no mirar.
+244 Una campana ahogada, verde de vejez. Sin su badajo solo puede zumbar.
+245 Un cristal de luz de estrellas caída que canturrea para sí.
+246 Demasiado empinado para trepar.
+247 Recoges una seta nocturna luminosa. ({})
+248 Recoges {1:a}.
+249 Aquí no hay nada. Miraste igualmente. Respeto.
+250 La Ciénaga, o lo que queda de ella. La turba se ha cuarteado en mil placas negras. Nada croa.
+251 El Brezal de Barlovento. Ahora el viento es caliente, y trae polvo en vez de lluvia.
+252 Recoges una esquirla de llama. Fría como la luz de las estrellas. ({}/3)
+253 Entre los huesos: un relicario de plata deslustrada. En la tapa hay tallado un ojo pequeño.
+254 Vidrio pálido, frío como la luna. Lo encajas en tu farol.
+255 Un patito de madera que se mece en la orilla del agua negra. Chirría.
+256 Una piedra solar, tibia como una mano que se sostiene. ({}/5)
+257 Recoges {} flechas.
+258 Recoges una flecha.
+259 Una página de diario, escrita con mano temblorosa. ({}/3)
+260 Una página de diario
+261 La perla negra de la Madre de la Laguna, varada entre las piedras. Está mojada, y sigue mojada.
+262 Un odre lleno. Bebe de él con T. Se rellena cuando bebes en agua dulce.
+263 Una moneda de tumba con un ojo en cada cara. ({})
+264 Un libro pardo lleno de nombres. La letra de Tobin.
+265 El badajo de hierro de la campana. Zumba contra tu palma.
+266 Una horquilla de plata con un diminuto ojo tallado, tirada en el polvo.
+267 El catalejo de Maren, un pequeño telescopio de latón, frío de rocío.
+268 Encuentras: {} x{}.
+269 Encuentras: {}.
+270 El santuario abre una boca llena de dientes.
+271 Te arrodillas ante el {}. Su pila guarda un poco de lluvia. Bebes, y el farol bebe también.
+272 Te arrodillas ante el {}. El farol bebe. Descansas.
+273 Viertes aceite sobre el {}. Una llama pálida se acuerda de sí misma.
+274 El {} está frío. Necesita aceite de santuario para recordar la llama.
+275 Llenas la petaca del leñador en el santuario.
+276 El brasero arde pálido. El pozo se encoge ante él.
+277 Un brasero frío de hierro negro.
+278 Tu farol es demasiado débil para compartir su llama.
+279 Cuatro fuegos pálidos. Ysh se estremece, y su ojo empieza a abrirse.
+280 El brasero toma tu llama. Arde pálido. Quedan {}.
+281 Las tres esquirlas se funden en el sello como la escarcha en una palma. La puerta se abre.
+282 Una puerta sellada de piedra negra con tres huecos fríos. Algo respira despacio al otro lado. ({}/3 esquirlas)
+283 Una veta de hierro estelar reluciente. Necesitarías un pico.
+284 Las tablas podridas crujen.
+285 El muro agrietado se mueve. Detrás suena hueco.
+286 Saltan chispas de la veta.
+287 Las tablas ceden. Un pozo baja a la Mina de la Estrella Caída.
+288 El muro se desmorona. Había una estancia detrás todo este tiempo.
+289 Se desprende un trozo de hierro estelar. ({})
+290 Aquí la tierra está suelta, como si hubieran enterrado algo. Necesitarías una pala.
+291 Cavas. Aquí estaba enterrado: {}.
+292 El cofre se abre con un crujido: {}.
+293 Las palabras están demasiado gastadas para leerlas.
+294 La capilla de las pequeñas luces
+295 Un atril
+296 Un tocón de cortar leña
+297 Una piedra antigua
+298 La voz de la campana rueda sobre la tierra seca, y nada responde.
+299 La campana de Valhondo
+300 Cocinas al fuego: {} de carne, {} de pescado. Huele a hogar.
+301 El fuego da calor. Descansas un momento.
+302 El fuego crepita. A los lobos no les gusta el fuego.
+303 El círculo de la primera mañana
+304 Tu farol está lleno de la primera luz. (M: el lago que te mostraron las sombras)
+305 La atalaya caída
+306 Subes lo que queda de la escalera, hasta que ya no queda escalera.
+307 La tierra de abajo ya está en tu mapa. (M)
+308 No tienes raíz amarga.
+309 No tienes heridas. Guárdala.
+310 Masticas la raíz amarga. Sabe a tierra y a lluvia vieja.
+311 No tienes nada que comer.
+312 No tienes hambre. La oscuridad es lo único que saboreas.
+313 No te cabe nada más.
+314 Una seta pálida en el estómago. Las pálidas no son comida.
+315 Te comes la seta pálida. Todo se vuelve muy callado y muy equivocado.
+316 Un pescado enfermo de un lago moribundo.
+317 Te comes el pescado enfermo. No deberías haberlo hecho.
+318 Te comes el pescado enfermo. Sabe a barro y a nada.
+319 Carne cruda, un estómago débil y mala suerte.
+320 Te lo comes crudo. Se te revuelve el estómago.
+321 Te lo comes crudo. Podría haber sido peor.
+322 Te comes {1:the}.
+323 El aceite solo arde de verdad sobre un santuario frío. Ponte a su lado.
+324 Vuelcas la petaca en tu farol. La llama se yergue.
+325 La petaca está vacía. Llénala en cualquier santuario encendido.
+326 Con dos plumas emplumas tres flechas. ({} flechas)
+327 Necesitas dos plumas para emplumar flechas.
+328 Ya empuñas {1:the}. {2}
+329 Le das grasa al farol. Humea, y luego arde con más brillo.
+330 No tienes arco. Bram el leñador tuvo uno, una vez.
+331 No quedan flechas.
+332 No tienes con qué hacer fuego.
+333 Aquí nada ardería para ti. No en esta oscuridad.
+334 Aún tienes las manos en carne viva del último fuego. Dales un momento.
+335 Ahí no puedes hacer fuego.
+336 Golpeas el pedernal. Prende un fuego pequeño. Cocina en él con E.
+337 En esta agua no vive nada. Nada que quisieras pescar.
+338 Lanzas el sedal. Nada se mueve en el agua tibia y quieta.
+339 Lanzas el sedal. Espera a que piquen y pulsa E.
+340 Bebes del último estanque. El agua sabe a lágrimas ajenas.
+341 Bebes. El agua está tibia y sabe a barro.
+342 El agua está fría y clara. No tienes sed.
+343 Bebes hondo. El agua está fría y clara.
+344 No tienes de dónde beber.
+345 No tienes sed. Aquí no, todavía no.
+346 El odre está vacío. Llénalo bebiendo en agua dulce o en un santuario.
+347 No tienes sed.
+348 Bebes del odre. (quedan {})
+349 Un pez. Quizá el último. Lo sostienes un momento, y lo dejas ir.
+350 Sacas un pez de ojos grises y lento. El agua los está enfermando.
+351 ¡Un pez! Plateado y furioso. Ásalo en una hoguera.
+352 Recoges un anzuelo vacío.
+353 El farol queda en el suelo. Adiós.
+354 Aceite de farol
+355 Esquirla de llama
+356 Raíz amarga
+357 Relicario deslustrado
+358 Amuleto de polillas
+359 Hoja de hierro sepulcral
+360 Hoja estelar
+361 Llave del Túmulo
+362 Moneda de tumba
+363 Seta nocturna
+364 Hierro estelar
+365 Pico oxidado
+366 Pala de Tobin
+367 Registro de Tobin
+368 Hacha de Bram
+369 Arco de caza
+370 Flecha
+371 Petaca del leñador
+372 Badajo
+373 Página de diario
+374 Brújula del peregrino
+375 Horquilla de plata
+376 Catalejo de Maren
+377 Vidrio lunar
+378 Mecha de repuesto
+379 Ratón muerto
+380 Patito de madera
+381 Diente de santuario
+382 Carne cruda
+383 Carne asada
+384 Bayas
+385 Seta parda
+386 Seta pálida
+387 Pescado crudo
+388 Pescado asado
+389 Grasa animal
+390 Caña de pescar
+391 Yesquero
+392 Pluma
+393 Piedra solar
+394 Colmillo de lobo
+395 Mensaje en una botella
+396 Perla de la Laguna
+397 Odre
+398 Pescado enfermo
+399 Cuchillo de plata
+400 Remo de Caronte
+401 Aceite de santuario en un frasco turbio. Viértelo sobre un santuario de camino frío para volver a encenderlo.
+402 Una astilla de fuego estelar caído, fría al tacto. El sello de la Aguja pide tres.
+403 Una raíz pálida y amarga. Mastícala para recuperar vigor. (tecla H)
+404 Plata, ennegrecida. En la tapa hay tallado un ojo pequeño. No se abre.
+405 Alas de polilla secas en un hilo. Las polillas de ceniza dejan en paz tu llama, y tu farol arde más despacio.
+406 Una hoja torcida, forjada con clavos de ataúd. Los espectros la temen: muerde las sombras con toda su fuerza. (X cambia)
+407 Hierro estelar. El golpe más duro; cada impacto destella y aturde, y cuesta un poco de aceite.
+408 Una pesada llave de hierro, fría tras veinte años en el bolsillo de un sepulturero.
+409 Una moneda antigua con un ojo acuñado en cada cara. Caronte, el barquero, quiere seis.
+410 Una seta luminosa del suelo del bosque. Hester quiere seis.
+411 Un pesado trozo de hierro que cayó del cielo. Garrick quiere tres.
+412 El viejo pico de Garrick. Golpea con él las vetas relucientes de las paredes de la mina.
+413 La pala de Tobin. Camina sobre tierra suelta para desenterrar lo que se enterró.
+414 Un libro pardo lleno de nombres, con la letra cuidadosa de Tobin.
+415 Un hacha de leñador, mellada y fría. Bram la querrá de vuelta.
+416 El viejo arco de Bram. Pulsa F para disparar una flecha hacia donde miras.
+417 Emplumadas con plumas grises. Las flechas falladas a menudo pueden recogerse.
+418 Llénala en un santuario; con ella alimentas tu farol en cualquier parte, una vez por llenado.
+419 La lengua de hierro de la campana de la capilla. Todavía zumba débilmente.
+420 Una página manchada de agua, escrita con mano temblorosa. El peregrino perdió tres.
+421 Su aguja señala lo que buscas. Mira la barra de abajo.
+422 Una horquilla de plata con un diminuto ojo tallado, como el del relicario.
+423 Un pequeño telescopio de latón. Maren lo dejó en la vieja atalaya.
+424 Vidrio pálido de la isla. Ahora tu farol admite más aceite.
+425 Una mecha de repuesto y una nota: gracias por jugar a oscuras.
+426 Un regalo de Hollín. Te quieren.
+427 Un patito de madera. Chirría. En la Laguna Negra no hay nada más aterrador.
+428 Un diente de un santuario que no era un santuario. No lo pienses.
+429 Carne cruda. Mejor asada en una hoguera. Se come con G.
+430 Carne asada. Muy saciante. Se come con G.
+431 Un puñado de bayas. Un poco de comida. Se come con G.
+432 Una seta parda corriente. Segura, y un poco saciante.
+433 Una seta pálida. Algo en ella te dice que no se come.
+434 Un pescado fresco. Mejor asado en una hoguera.
+435 Un pescado asado. Saciante. Se come con G.
+436 Grasa derretida. Con ella alimentas un poco tu farol.
+437 Ponte junto al agua y pulsa E de cara a ella. Cuando piquen, pulsa E otra vez.
+438 Pedernal y musgo seco. Pulsa B para encender una hoguera delante de ti.
+439 Una pluma. Con dos de tu zurrón emplumas tres flechas.
+440 Una piedra tibia de la primera mañana. El templo quiere cinco.
+441 Un colmillo de lobo. Un trofeo, nada más.
+442 Una nota: si estás leyendo esto, hay otro valle. Siempre lo hay.
+443 Una perla negra que dejó caer la Madre de la Laguna. Siempre está mojada, incluso en el calor más seco.
+444 Tres tragos de agua. Se rellena solo cada vez que bebes en agua dulce. Se bebe con T.
+445 Un pez de ojos grises de un lago moribundo. Comerlo es mala idea, pero morir de hambre también.
+446 El cuchillo de la madre de Wren. Muy rápido; la plata muerde a los muertos inquietos. Débil contra las sombras.
+447 El viejo remo de Caronte. Lento, barre tres casillas a la vez, lanza lejos a los enemigos. Débil contra las sombras.
+448 manos desnudas
+449 PUÑOS
+450 HIERRO
+451 PLATA
+452 REMO
+453 ESTRELLA
+454 Anciana Maren
+455 Hermana Ilse
+456 Tobin, el sepulturero
+457 Wren
+458 El Ciervo Gris
+459 Un peregrino perdido
+460 Hester, la herbolaria
+461 Garrick, el herrero
+462 Bram, el leñador
+463 Caronte, el barquero
+464 Hollín
+465 El Espantapájaros
+466 Un cervatillo pálido
+467 El último espectro
+468 El relicario de plata
+469 El camino largo
+470 Cada nombre
+471 Seis setas nocturnas
+472 Hierro del cielo
+473 El Hombre Astado
+474 El pago del barquero
+475 Las páginas del peregrino
+476 La campana ahogada
+477 La perla de la Laguna
+478 La tumba de tu partida guardada
+479 La voz del pozo
+480 El regalo de Hollín
+481 El espantapájaros que ve
+482 La estancia tras el muro agrietado
+483 El farol lunar
+484 El pato de la Laguna Negra
+485 La piedra que sabe la hora
+486 El diario de Ysh
+487 El santuario con dientes
+488 El fin del mundo
+489 Las polillas se inclinan
+490 El sol parpadeó
+491 El último espectro
+492 El cervatillo pálido
+493 Un mensaje de otro valle
+494 El último pez
+495 La perla de la hija
+496 La campana de Valhondo
+497 La congregación de luces
+498 Las piedras que recuerdan el sol
+499 Habla con la anciana Maren junto al pozo de la aldea.
+500 Pide aceite de santuario a la hermana Ilse en la capilla, al norte del pozo.
+501 Ve al este, al Bosque del Ocaso. Busca al Ciervo Gris en su claro del norte.
+502 el Túmulo bajo el cementerio
+503 la Nave bajo la Laguna Negra
+504 la Mina de la Estrella Caída en el norte
+505 Esquirlas de llama {}/3. Recoge lo que dejaron caer los guardianes.
+506 Esquirlas de llama {}/3. Busca {}.
+507 Lleva las tres esquirlas de llama al este, a la puerta de la Aguja Hueca.
+508 Adéntrate en la Aguja Hueca. Encuentra a Ysh.
+509 Enciende los cuatro braseros. Golpea a Ysh mientras su ojo esté abierto.
+510 La mañana es tuya. Cinco piedras solares esperan al templo. Bebe mientras haya agua.
+511 Los lagos han desaparecido. Baja al manantial por donde se fue la última agua. Encuentra a Nhal.
+512 Rompe las cuatro urnas que guardan los ríos. Golpea a Nhal cuando suba a respirar.
+513 El agua ha vuelto a casa.
+514 El farol se apaga.
+515 Hecho.
+516 Encuentra el relicario de plata que la madre de Wren perdió en el Bosque del Ocaso.
+517 Wren espera cualquier otra señal de su madre. ¿Una horquilla de plata?
+518 Encuentra el registro de Tobin en algún lugar del Túmulo.
+519 Lleva a Hester seis setas nocturnas luminosas del suelo del bosque ({}/6).
+520 Extrae hierro estelar en la Mina de la Estrella Caída para Garrick ({}/3).
+521 Recupera el hacha de Bram del Hombre Astado, al sur del camino.
+522 Lleva seis monedas de tumba a Caronte, en la Laguna Negra ({}/6).
+523 Encuentra las tres páginas perdidas del diario del peregrino ({}/3).
+524 Sube el badajo de la campana de la capilla desde la Nave Anegada.
+525 Encuentra el catalejo de Maren en la vieja atalaya, al sureste del bosque.
+526 Todo lo que se lleva la laguna acaba en la Isla de los Susurros, dice Caronte. Busca allí la perla negra de la Madre.
+527 UMBRA VALE
+528 En el Valle de Umbra el sol no ha salido en novecientas noches. Los aldeanos dejaron de contar en trescientas.
+529 Lejos, al este, bajo la Aguja Hueca, algo antiguo se revuelve en sueños. Su nombre es Ysh. Cada vez que se agita, todas las llamas del valle arden un poco más bajas.
+530 Llevas el último farol que aún arde color ámbar. Se está muriendo, como todo aquí se muere. La anciana Maren te espera junto al pozo.
+531 Dificultad: {}. No se puede guardar, y la muerte es definitiva. Si la oscuridad te lleva, el valle te olvida y vuelves a empezar.
+532 WASD o flechas para moverte. Camina hacia la gente para hablar, hacia los santuarios para rezar, hacia los enemigos para golpear. Espacio: esquivar. L: abrir el farol. I: zurrón, J: diario, M: mapa, ?: ayuda.
+533 La anciana Maren espera junto al pozo.
+534 YSH, EL DIOS QUE DESPIERTA
+535 La cámara es cálida y húmeda, como el interior de una boca. Algo inmenso yace enroscado en el pozo, y las paredes respiran con él.
+536 Cuatro braseros muertos rodean el pozo. Tu farol tiembla hacia ellos, como si supiera para qué sirven.
+537 ...pequeña... luz... eres... un sueño que estoy teniendo... quédate quieta... para que pueda despertar...
+538 Enciende los cuatro braseros con tu farol. Golpea cuando se abra su ojo.
+539 LA MAÑANA
+540 Despiertas en una hierba mojada de rocío. Sobre ti, el cielo tiene el color de un aliento contenido, y luego, despacio, el de la mañana.
+541 El valle no es el valle que conocías. Los caminos se han movido. Las colinas se han movido. Será distinto cada vez que apartes la vista.
+542 Hay ciervos en la linde del bosque. Pájaros. Huele a humo desde algún sitio. Tu farol sigue ardiendo, por costumbre.
+543 En algún lugar de esta tierra esperan cinco piedras solares y un templo que recuerda la primera mañana. O podrías simplemente vivir aquí. Nadie lleva la cuenta. (Salvo el diario.)
+544 Come (G), caza (F con el arco), pesca (E junto al agua), haz fuego (B). Las noches siguen siendo de la oscuridad. Semilla del mundo {}.
+545 SEGUNDA PARTE: LA SED
+546 El suelo se estremece. En el último lago, el agua empieza a girar, despacio al principio, luego más deprisa, y se escurre por un agujero que ayer no estaba.
+547 De todos los cauces secos a la vez llega una voz como agua sobre piedra: LA LUZ HA VUELTO. HACE TANTO CALOR. TENGO TANTA SED.
+548 MÍOS. LOS RÍOS SON MÍOS. LA LLUVIA ES MÍA. LOS GUARDÉ MIENTRAS YSH SOÑABA LA OSCURIDAD, Y TÚ ME DESPERTASTE CON TU PEQUEÑO SOL.
+549 Donde estaba el último lago, un manantial se abre en el barro agrietado, respirando aire frío. Nhal está ahí abajo, con toda el agua del mundo.
+550 Encuentra el manantial por donde se fue el último lago.
+551 NHAL, QUE GUARDA EL AGUA
+552 La cámara está fría, y gotea. En el último estanque del mundo yace algo inmenso y pálido, enroscado sobre sí mismo como una anguila dormida.
+553 Cuatro grandes urnas rodean el estanque, sudando. Dentro se oyen ríos.
+554 ...un ladrón... con un pequeño sol... me quitaste la oscuridad... me quitaste a mi hija... y ahora vienes por mi agua...
+555 Rompe las cuatro urnas. Sin sus ríos, Nhal tendrá que subir a respirar.
+556 Nhal yace boqueando en el barro de su propio estanque, como los peces de los lagos secos de arriba. A tu alrededor, los ríos liberados suben por las paredes, hacia la luz.
+557 ...por favor... hace tanta sequía allá arriba... el sol se lo lleva todo... yo solo quería guardarlo...
+558 No tienes nada que darle. Nada que quisiera aceptar. Solo queda la hoja, y los ríos que esperan volver a casa.
+559 NHAL
+560 La perla negra de tu zurrón está tibia y mojada. Era de la Madre de la Laguna. De la hija de Nhal.
+561 GOLPEAR
+562 DEVOLVER LA PERLA
+563 Así que el farol te eligió a ti. Siempre escoge a los que no pueden dormir.
+564 Escúchame. La Aguja del este no es una torre. Es una tapa. Ysh yace debajo, y Ysh está despertando.
+565 Cuando su ojo se abre, se bebe la luz. No solo la nuestra. Toda. Las estrellas fueron las primeras. ¿Recuerdas las estrellas? No. Eso fue antes de tu tiempo.
+566 Ve a ver a la hermana Ilse en la capilla, al norte de aquí. Ella guarda el último aceite de santuario. Luego ve al este por el Bosque del Ocaso y busca al Ciervo Gris. Recuerda cómo se cerró la Aguja.
+567 La capilla está al norte, el bosque al este. No dejes que se apague la llama. Todavía no.
+568 Tres esquirlas. Claro que son tres. Todo lo antiguo viene de tres en tres, como los golpes en una puerta de noche.
+569 El Túmulo está bajo el cementerio. Tobin guarda la llave, y los muertos guardan el resto.
+570 Una cosa más. De joven miraba las estrellas desde la vieja atalaya, al sureste, pasado el bosque. Allí arriba me dejé el catalejo.
+571 Si lo encuentras, tráemelo. Todavía recuerda dónde están las cosas.
+572 Lo encontraste. Mira a través de él. No, a mí no. A la oscuridad.
+573 Ahí. ¿Ves las lucecitas? Lugares que las estrellas recuerdan. Te los marcaré en el mapa. Pulsa M.
+574 Tres esquirlas: el Túmulo, la Laguna Negra, la Mina de la Estrella Caída. Has encontrado {}. Date prisa, pero no corras. Quien corre tropieza.
+575 Las llevas las tres. Siento su calor desde aquí. O recuerdo el calor. Ya cuesta distinguirlo.
+576 No mires atrás hacia nosotros. Solo somos sombras que aún no se han dado cuenta.
+577 El santuario todavía arde, por ahora. Reza ante él si tu farol tiene hambre. Luego habla con Maren junto al pozo.
+578 Te envía Maren. Cómo no. Llevaba tiempo esperando a alguien con la suficiente insensatez.
+579 Toma. {} de aceite de santuario. Los santuarios de camino del Bosque del Ocaso se han enfriado. Vierte aceite sobre una piedra fría y recordará lo que fue.
+580 Un frasco
+581 {} frascos
+582 Reza ante cualquier santuario encendido y tu farol beberá. Ya nada más lo alimenta. Ya nada más arde de verdad.
+583 Nuestra campana no suena desde hace nueve años. Los ahogados se llevaron su badajo a la nave bajo la Capilla Hundida. Allí la tocan, bajo el agua. En las noches tranquilas se oye.
+584 Si encuentras el badajo, tráemelo. Una campana tocada recuerda cada llama que alguna vez llamó. Todos los santuarios fríos del valle la oirán.
+585 Lo encontraste. Mojado, y frío, y todavía cantando un poco.
+586 Apártate.
+587 La campana suena una vez, muy grave. Lejos, en el bosque y en las colinas, responden fuegos pálidos.
+588 Y responde algo más, desde muy hondo. No es un santuario. Algo húmedo, dándose la vuelta en sueños. ¿Tú también lo oíste?
+589 El badajo está en algún lugar de la Nave Anegada, bajo la capilla de la isla. Escucha el tañido.
+590 Desde que sonó la campana, sueño con agua cada noche. Agua profunda, muy quieta, esperando a que alguien traiga de vuelta el sol. No me gustan esos sueños.
+591 ¿Alguien más que va al este? Ahora cavo los hoyos por adelantado. Así ahorramos tiempo todos.
+592 No me mires así. Toma. Hierro sepulcral. El viejo Corrin lo forjó con clavos de ataúd. A los espectros no les gusta su sabor.
+593 Así que Maren te habló del Túmulo. Toma. La llave está fría porque lleva veinte años en mi bolsillo y yo soy un hombre frío.
+594 El Rey del Túmulo está ahí abajo. Fue un buen rey, una vez. Eso es lo que lo hace peor.
+595 Y si ves ahí abajo un libro pardo, con mi letra, es mío. Apunto a todos los que entierro. Se me cayó huyendo.
+596 Mi registro. Siguen ahí todos los nombres. Bien. Alguien debería recordarlos.
+597 Llévate mi vieja pala. El valle está lleno de cosas que la gente enterró y olvidó. Donde la tierra esté suelta, cava.
+598 Los espectros del bosque no son crueles. Tienen hambre. Tu luz es la última comida que queda en el valle.
+599 Mantenla brillante y ellos mantendrán la distancia. Cuando la llama baja, se vuelven osados. Recuérdalo.
+600 Una horquilla. Suya. Con el ojito.
+601 Entonces bajó a la tierra, buscando dónde cayeron las estrellas. Siempre tomaba el camino largo.
+602 Toma esto. También era suyo. Un cuchillo de plata. Decía que la plata recuerda lo que olvidan las cosas muertas.
+603 Tengo una vela en la ventana. También llevaba una horquilla de plata, ¿sabes? Si alguna vez la ves, me gustaría saber dónde.
+604 Tengo una vela en la ventana. Para cuando vuelva.
+605 Es suyo. Es su relicario.
+606 Entonces sigue ahí dentro, buscando. Volverá a casa cuando vuelva la luz. ¿Verdad que sí?
+607 Toma esto. Lo hizo ella. Es un amuleto de polillas. Las polillas nunca le tienen miedo a un farol.
+608 De plata, con un ojito tallado delante. Decía que era para la suerte. Se fue hacia el norte, creo. Pasado el camino viejo.
+609 Mi madre se fue al Bosque del Ocaso a buscar las estrellas. Decía que habían caído allí, entre los árboles.
+610 Llevaba un relicario de plata. Si lo encuentras, ¿lo traerás? ¿Para que sepa el camino a casa?
+611 Pequeña luz. El bosque te observa desde que dejaste el camino viejo.
+612 Yo estaba aquí cuando se alzó la Aguja. No la construimos para honrar a Ysh. La construimos para mantener su ojo cerrado.
+613 Ysh no es lo único antiguo bajo el valle. Hay otro, más viejo y más frío, que guarda el agua. Duermen por turnos, esos dos. Mientras uno despierta, el otro sueña.
+614 La tapa se ha agrietado. El sello solo obedece al fuego que cayó del cielo, y tres de esos fuegos cayeron la noche en que se apagaron las estrellas.
+615 Uno yace en el Túmulo bajo tu aldea, en manos de un rey que no quiso morir. Otro se hundió en la Laguna Negra, bajo la capilla ahogada. Otro golpeó las colinas del norte, y los hombres cavaron tras él hasta que la mina se los tragó.
+616 Lleva los tres a la puerta de la Aguja. Luego baja adonde sueña Ysh. Lo que harás allí, no puedo verlo. Mi vista termina en esa puerta.
+617 Tres fuegos. Llevas {}. El bosque es paciente, pequeña luz. Ysh no.
+618 Quema frío, ¿verdad? Todo fuego verdadero quema así, al final.
+619 No entres. No entres. Yo entré.
+620 Las escaleras bajan, pero las salas suben. Las paredes piensan. Puedes oírlas si contienes el aliento.
+621 No está enfadado. Eso es lo peor. Solo está despertando, como despiertas tú. No sabe que estamos aquí.
+622 El viento me quitó el diario. Tres páginas. Si las encuentras, tráemelas. Quisiera recordar lo que escribí antes de olvidar lo que vi.
+623 Mis páginas. Sí. Sí. Es mi letra. Era más valiente cuando escribí esto.
+624 Toma la brújula. Señala lo que buscas. Nunca, ni una sola vez, señaló lo que buscaba yo.
+625 Tres páginas. Tienes {}. El viento se las llevó al este, y hacia abajo, y a la oscuridad.
+626 Ysh sueña el valle. Cuando despierte, el sueño termina. ¿Lo ves? ¿Lo ves?
+627 Cuidado con los tarros. Algunos todavía están vivos.
+628 Tienes cara de estar a punto de meterte en el Bosque del Ocaso. Pues hazte útil. Las setas nocturnas que brillan allí: tráeme seis.
+629 Basta con pasar por encima, salen fácilmente. Quieren que las recojan. Eso debería preocuparte más de lo que te preocupa.
+630 Seis. Estupendo. No te muevas.
+631 Ya está. Un tónico de seta nocturna y mala uva. Ahora tu corazón latirá un poco más fuerte, y tu raíz amarga te hará más efecto.
+632 Setas nocturnas: {} de seis. Crecen en el suelo del bosque y brillan como si supieran algo.
+633 Si algo en el bosque te ofrece una seta, di que no. A menos que sea yo.
+634 Mi abuela decía que el valle tenía siete ríos. ¡Siete! Ahora tenemos una laguna y mucho barro. Los ríos no se van así como así, criatura. Algo los llamó a casa.
+635 La fragua lleva años fría. Ya nada en el valle arde lo bastante caliente.
+636 Pero en la Mina de la Estrella Caída hay hierro que cayó del cielo. Hierro estelar. No necesita calor, solo paciencia.
+637 Toma este pico. Tráeme tres trozos y te forjaré una hoja que la oscuridad recordará.
+638 Hierro estelar. Míralo, bebiéndose tu luz.
+639 Dame un momento y un yunque frío. Ya está. Nunca estará caliente, pero tampoco se mellará.
+640 Cada golpe que asesta destella como una estrella fugaz. Lo que alcanza olvida lo que estaba haciendo. A cambio le da sorbos a tu farol, ojo.
+641 Hierro estelar: {} de tres. Las vetas brillan en las paredes de la mina. Camina hacia ellas con el pico.
+642 Úsala bien. O al menos úsala a menudo.
+643 Aléjate de la puerta. Oh. Eres de verdad. Perdona. El bosque gasta bromas.
+644 Algo se llevó mi hacha. Alto, con cuernos que le crecen donde debería tener la cara. Ronda el bosque profundo al sur del camino.
+645 Tráeme el hacha y te quedas con mi viejo arco. Desde que le vi la cara a esa cosa no apunto derecho.
+646 ¡Mi hacha! Y sigues de una pieza. Casi.
+647 Toma, el arco, y las flechas que me quedan. Pulsa F para disparar una flecha hacia donde miras.
+648 Y esta petaca. Llénala en cualquier santuario y alimentará tu farol una vez, estés donde estés. Úsala desde el zurrón.
+649 Al sur del camino. Cuernos. Sin cara. No tiene pérdida, aunque ojalá la tuviera.
+650 Cuando esto acabe voy a talar todos los árboles de este bosque. Empezando por los que miran.
+651 Así que la Madre de la Laguna ha muerto. Lo noté en los remos, de punta a punta del agua.
+652 Guardaba una perla negra, siempre mojada, como una lágrima que nunca se seca. Cuando se hundió, la perla no se habría quedado con ella.
+653 Todo lo que se lleva la laguna acaba en la Isla de los Susurros, tarde o temprano. Los muertos van allí a estar callados. Las perlas también.
+654 Si la encuentras, guárdala. Mantenla mojada. Algún día alguien vendrá a pedirla, y querrás tenerla.
+655 La travesía cuesta seis monedas de tumba, ojo. De las antiguas, con el ojo en las dos caras.
+656 Ya has pagado. Sube.
+657 La barca está cerrada. A menos que puedas pagar.
+658 Monedas de tumba. De las antiguas, con el ojo en las dos caras. Los muertos me pagaban con ellas. Seis, y te llevo remando a un sitio adonde no va nadie.
+659 Eso sí, la laguna baja cada año. Un dedo. No hacia la tierra. Hacia abajo. Algo debajo está bebiendo, despacio y con paciencia.
+660 Seis. Contadas dos veces. Siéntate en el medio. No metas la mano en el agua.
+661 Y llévate el remo viejo. Tengo uno nuevo. Este ha devuelto al agua a más muertos de los que tú conocerás jamás.
+662 Monedas: {} de seis. Busca donde miran los muertos: en la tierra, en la oscuridad, en sus propios bolsillos.
+663 ¿Otra vez? Quien ha pagado, ha pagado. Sube.
+664 Caronte espera en la barca, con el remo sobre las rodillas. «¿Ya has visto bastante?»
+665 Hollín deja algo a tus pies y te mira, muy satisfecha. Un ratón muerto. Es lo más bonito que alguien ha hecho por ti en años.
+666 Mrrp.
+667 Hollín se apoya en tus botas. El farol le convierte los ojos en dos lunas pequeñas.
+668 Hollín te ignora con gran dignidad.
+669 Por fin. Alguien que ve en la oscuridad.
+670 No te preocupe que la luz se apague. Preocúpate por lo que mantenía fuera.
+671 Es un espantapájaros. No se mueve. Desde luego, no te está mirando.
+672 Antes le tenía miedo a tu luz. Ahora hay luz por todas partes, y nada de lo que tener miedo.
+673 No sé qué hacer conmigo. Quizá aprenda a que me gusten las mañanas. ¿Crees que los espectros pueden aprender?
+674 Un ciervo joven de ceniza y nieve nueva, pastando con la manada. No te tiene miedo.
+675 En algún lugar, muy lejos, un viejo ciervo gris está orgulloso de los dos.
+676 El cervatillo pálido bebe de un charco junto al pozo viejo, lo último de todo un lago. Te mira como si tú pudieras saber adónde se fue el agua.
+677 No lo sabes. Vuelve al charco y bebe despacio, para que dure.
+678 El cervatillo vuelve a estar en pie, flaco pero firme. No se aparta de la última hierba verde y vigila el estanque como un centinela.
+679 El cervatillo pálido yace en la hierba junto al último estanque. Está demasiado débil para levantarse, y el agua está a unos pasos, que es lo mismo que una legua.
+680 Te mira. No pide nada. Los ciervos no saben pedir.
+681 DARLE AGUA DE TU ODRE
+682 DEJARLO
+683 Lo dejas tendido en la hierba. No te sigue con la mirada.
+684 Tu odre está vacío. El estanque está ahí mismo. Podrías llenarlo.
+685 El cervatillo espera en lo alto de los viejos escalones, mirando hacia la oscuridad adonde se fue el agua. No te seguirá. Pero estará aquí.
+686 VALHONDO. CONSTRUIDO EN EL TERCER VERANO SIN LLUVIA, SOBRE BUENA TIERRA NEGRA, DONDE HABÍA ESTADO EL LAGO.
+687 El libro parroquial de Valhondo. El agua ha pasado por cada página y las ha dejado rígidas, pero la tinta aguantó.
+688 Tercer verano sin lluvia. Construimos en el valle, donde había estado el lago. La tierra es negra y buena. La vieja Wenna dice que el agua no se ha ido, solo está guardada, y que la que la guarda la querrá de vuelta. Nos reímos. Vivíamos al calor.
+689 Noveno año. Hoy el sol se ha cerrado. No tras una nube: se cerró, despacio, como un ojo. Wenna bajó al pozo seco, escuchó y volvió sonriendo. Dijo: ahora duerme ELLA.
+690 La misma noche. Oímos los ríos volviendo a casa.
+691 El resto de la página está en blanco, salvo una línea parda que la cruza de lado a lado, donde estuvo el agua.
+692 AQUÍ YACE WENNA, QUE TENÍA RAZÓN.
+693 TOMAS COOPER. CAVÓ EL POZO. NUNCA RETUVO NI UNA GOTA.
+694 NUESTRA PEQUEÑA, NACIDA AL SOL.
+695 ABEL Y MARTA. NO QUISIERON DEJAR LA CASA.
+696 Hay espinas de pescado en espiral alrededor del pozo viejo, todas apuntando hacia abajo. Muy abajo, muy lejos, algo exhala.
+697 Entras en Valhondo. Las calles son limo, los portales están llenos de barro y huesecillos. Aquí vivió alguien. Alguien barría estos escalones.
+698 Tocas la campana de Valhondo. Es lo más ruidoso que ha pasado aquí en doscientos años.
+699 Lejos, lo que queda del agua se estremece, como si algo bajo ella hubiera girado la cabeza.
+700 Allá en el lago, bajo el agua, una campana suena una vez.
+701 Un diario sobre un tocón, sujeto con una piedra. En la tapa: EDRIK, LEÑADOR. HERMANO DE BRAM, SI CONOCES A BRAM.
+702 Novecientas noches corté leña a tientas. Bram me escribió desde el Bosque del Ocaso que el último farol se había ido al este, y que el Hombre Astado había muerto. Parecía contento. Bram nunca parece contento.
+703 Esta mañana salió el sol. Me senté en este tocón y lo miré hasta que me lloraron los ojos. Luego corté leña de todos modos. Un hombre debe tener leña, haya sol o no.
+704 Al amanecer, el agua del pozo sabía a hierro. Luego dulce. Luego, por un momento, no hubo nada, como si todo el valle contuviera el aliento. Luego volvió. No se lo conté a nadie. ¿A quién iba a contárselo?
+705 Me fui al este a ver el mar. Las flechas son para quien las necesite. Deja el hacha. Era de nuestro padre.
+706 Un himnario yace abierto sobre el atril. Todos sus himnos hablan de la oscuridad: cómo esperar en ella, cómo cantar en ella, cómo dormir en ella. La última página está en blanco, como si alguien hubiera querido escribir un himno para la mañana y nunca hubiera sabido cómo empezar.
+707 En el margen, a lápiz, muy pequeño: TODAVÍA VIENEN, AL CAER LA NOCHE. SED AMABLES CON ELLOS.
+708 En los bancos hay pequeñas luces sentadas, cada una del tamaño de la llama de una vela. Cuando te acercas al atril se vuelven hacia ti, todas a la vez, como se vuelve una congregación cuando se abre la puerta.
+709 Esperan el himno. No sabes ningún himno. En su lugar alzas tu farol, tan alto como llega.
+710 Las luces se inclinan, una a una, y se apagan, como gente que sale en silencio tras un oficio muy largo.
+711 Las pequeñas luces siguen en los bancos, pacientes como siempre. Una se aparta para hacerte sitio.
+712 EL CÍRCULO RECUERDA LA PRIMERA MAÑANA. PONTE EN ÉL CUANDO LLEGUE LA SIGUIENTE.
+713 La primera luz atraviesa el círculo y cae sobre el sol tallado a tus pies. Por un momento las piedras recuerdan haber estado tibias, y tú también.
+714 Sus largas sombras barren la hierba y señalan todas hacia el mismo lado. Las sigues con la vista hasta un lago que conoces, y en tu mente ves lo que hay debajo: agua, muy honda, y algo enroscado en el fondo, contando.
+715 Luego solo es la mañana.
+716 Un sol tallado, gastado casi hasta quedar liso. Las piedras de alrededor miran todas al este, esperando la primera luz.
+717 TALLADO EN EL ÚLTIMO ESCALÓN: VIGILÉ NOVECIENTAS NOCHES ESPERANDO EL SOL. LLEGÓ MIENTRAS DORMÍA. SEAS QUIEN SEAS: AUN ASÍ MERECIÓ LA PENA. AHORA VIGILA LOS RÍOS POR MÍ. CUÉNTALOS MIENTRAS PUEDAS.
+718 Desde aquí arriba la tierra parece capaz de durar para siempre. Cuentas los ríos. No se tarda mucho.
+719 Desde aquí arriba ves los lagos encogerse, como charcos en un camino caliente. Vuelves a contar los ríos. Se tarda todavía menos.
+720 Una mesa, en lo hondo de la roca, adonde nadie debería haber cargado una. Está puesta para dos: dos platos, dos tazas y un farol como el tuyo, frío.
+721 Una silla mira hacia donde entraste. La otra mira a la pared.
+722 El polvo cubre todo con una capa gruesa, salvo el segundo plato. Alguien lo ha limpiado, y no hace mucho.
+723 El segundo plato sigue limpio. No lo tocas, y no te sientas.
+724 AQUÍ UNOS VIEJOS ESCALONES BAJAN AL LAGO, Y SIGUEN, BAJO EL AGUA, MÁS ALLÁ DE DONDE LLEGA LA LUZ. QUIEN LOS CONSTRUYÓ PENSABA VOLVER A SUBIR.
+725 Alrededor de este último estanque la hierba aún está verde. Todos los animales que quedan en el mundo parecen estar aquí, y ninguno huye de ti.
+726 El cervatillo pálido yace junto al último estanque, muy quieto. El agua estaba ahí mismo. No bastó.
+727 Valhondo vuelve a hundirse, en silencio, como ya lo hizo una vez.
+728 Un ciervo pálido sale corriendo por el verde, persiguiendo la lluvia.
+729 Junto al último estanque, la hierba nueva crece sobre algo pequeño y pálido.
+730 AQUÍ YACE ODO FENN. MANTUVO ENCENDIDAS LAS LÁMPARAS.
+731 MARA VELL. SE FUE CAMINANDO AL ESTE.
+732 La piedra está en blanco. La hierba que la rodea no está muerta.
+733 Una tumba vacía, recién cavada. Tobin es meticuloso.
+734 BREN Y SILA, QUE ESPERARON LA MAÑANA.
+735 Sin nombre. Solo un ojo cerrado, tallado.
+736 ALDER CROW. CONTÓ LAS NOCHES HASTA QUE YA NO PUDO.
+737 Las letras han sido raspadas desde dentro.
+738 AQUÍ YACE TU PARTIDA GUARDADA. NUNCA EXISTIÓ. DESCANSA EN PAZ, TÚ, QUE LLEVAS EL FAROL.
+739 Ysh cierra su ojo.
+740 Tu farol se inclina hacia él, como una polilla se inclina hacia una ventana.
+741 La llama se apaga.
+742 Durante mucho tiempo no hay nada en absoluto.
+743 Luego, muy por encima del valle, una línea pálida se abre en el borde del mundo.
+744 Podría ser el alba.
+745 Podría ser un ojo.
+746 EL REY QUE NO QUISO MORIR PIDIÓ QUE LO ENTERRARAN CON LOS OJOS ABIERTOS. OBEDECIMOS. LE TENÍAMOS MIEDO. TODAVÍA SE LO TENEMOS.
+747 TOCAMOS LA CAMPANA HASTA QUE LLEGÓ EL AGUA. NO CAYÓ COMO LLUVIA. SUBIÓ DESDE ABAJO, Y BUSCABA ALGO. SEGUIMOS TOCANDO.
+748 DÍA 40: LA ESTRELLA SIGUE CALIENTE. DÍA 41: LA ESTRELLA ESCUCHA. DÍA 42: HEMOS DEJADO DE CAVAR. ELLA NO.
+749 Un diario, con una letra demasiado grande para la página. DÍA UNO: SOÑÉ UNA PEQUEÑA LUZ. DÍA DOS: LA PEQUEÑA LUZ ES MOLESTA. DÍA TRES: SE ACERCA. VOY A DESPERTAR YA.
+750 DESDE AQUÍ CONTÁBAMOS LAS ESTRELLAS CADA NOCHE. UNA NOCHE HUBO NOVECIENTAS. A LA SIGUIENTE, NINGUNA.
+751 HICIMOS LA TAPA CON LA PIEDRA DEL CIELO. AGUANTA MIENTRAS ALGUIEN RECUERDE POR QUÉ.
+752 Alguien ha grabado en el suelo: GRACIAS POR JUGAR A OSCURAS. Al lado hay una mecha de repuesto.
+753 ...las escaleras bajan, pero las salas suben. Conté los escalones dos veces y me salieron dos números distintos. Las paredes me escuchaban contar...
+754 ...las viejas canciones dicen que hay DOS durmientes bajo el valle. Uno para la luz y otro para el agua. El de la luz está inquieto. El otro solo espera...
+755 ...si la luz vuelve alguna vez, no lo celebréis. Llenad todas las jarras que tengáis. Algo ahí abajo despertará con sed...
+756 ANTES DE LA AGUJA ERAN DOS. YSH, QUE BEBE LA LUZ. NHAL, QUE GUARDA EL AGUA. MIENTRAS UNO DESPIERTA, EL OTRO DUERME. REZAD PARA QUE NUNCA CAMBIEN DE LUGAR.
+757 LOS RÍOS NO SE FUERON. LOS LLAMARON A CASA, UNO A UNO, Y LOS VERTIERON EN JARRAS.
+758 AQUÍ LOS AHOGADOS SE VOLVIERON LOS SEDIENTOS. NADA EN EL MANANTIAL HA BEBIDO EN MIL AÑOS.
+759 UNA PIEDRA QUE ESTUVO BAJO EL AGUA MIL AÑOS: EL AGUA NO SE HA PERDIDO. ESTÁ GUARDADA.
+760 TALLADO BAJO EL LAGO, DONDE NADIE DEBERÍA HABERLO LEÍDO NUNCA: CUANDO VUELVA EL SOL, ELLA LLAMARÁ A SUS RÍOS A CASA.
+761 LOS PECES LO SABEN. LOS PECES SIEMPRE LO SABEN PRIMERO.
+762 UN LAGO ES SOLO UN ALIENTO CONTENIDO. ALGUIEN LO ESTÁ CONTENIENDO.
+763 El río parece más bajo esta mañana. Seguramente no es nada.
+764 Los ríos se están secando. El barro se agrieta donde ayer corría el agua.
+765 Un lago se muere más deprisa que todos los demás. De él se alza algo oscuro, como tejados. (M)
+766 Los peces se apiñan en lo que queda del agua. Ahora es fácil pescarlos.
+767 La hierba se ha vuelto color paja. Cruje bajo tus botas.
+768 Los lagos se encogen desde la orilla. Los pájaros se han callado.
+769 Hay peces muertos en el barro. Los animales están flacos, y los lobos ya no esperan a la noche.
+770 No has visto un ciervo en todo el día. Sus huellas van todas en la misma dirección, hacia el último verdor.
+771 Los árboles pierden las hojas. En verano.
+772 Hasta el mar se retira de la orilla, como si algo tirara de él.
+773 Hay mucho silencio. Hasta las moscas se han rendido.
+774 En algún lugar un lago exhala, y no vuelve a inspirar.
+775 Nhal se deshace como una ola contra una roca.
+776 Cada gota que guardó cae a la vez.
+777 Llueve tres días seguidos. A nadie le importa.
+778 Los ríos encuentran sus viejos cauces, y luego otros nuevos.
+779 Vuelven los peces. Luego las garzas. Luego las ranas, a voces.
+780 Algunas noches los lagos están muy quietos, como si escucharan por si llega alguien.
+781 Nadie responde. El agua ya solo es agua.
+782 Tiendes la perla negra.
+783 Nhal la toma, con suavidad, como quien recupera la mano de un niño.
+784 Entonces suelta los ríos. Todos, todos a la vez.
+785 Se hunde de nuevo en la oscuridad bajo los lagos, con la perla, y duerme.
+786 La lluvia que cae esa noche es tibia.
+787 Hay quien dice que ahora los lagos son más hondos. Hay quien dice que son más amables.
+788 Las dos cosas son ciertas. Así dan las gracias las cosas antiguas.
+789 EL SOL SALIÓ EN LA MAÑANA NOVECIENTOS UNO. NADIE LO CELEBRÓ. LO HABÍAMOS OLVIDADO.
+790 UNOS DICEN QUE EL SOL ES NUEVO. OTROS DICEN QUE ES MUY VIEJO Y QUE SOLO AHORA SE HA ABIERTO.
+791 LOS CIERVOS VOLVIERON PRIMERO. LUEGO LOS PÁJAROS. LUEGO, DESPACIO, LA GENTE QUE HABÍA DEJADO DE TENER MIEDO.
+792 AQUÍ ESTABA LA CASA DE UN FAROLERO. YA NO TIENE TRABAJO. DICE QUE NUNCA HA SIDO TAN FELIZ.
+793 SI EL SOL PARPADEA ALGUNA VEZ, NO SE LO DIGAS A NADIE. DÉJALES TENER ESTO.
+794 LOS LOBOS NO TEMEN A LOS FAROLES. LOS LOBOS TEMEN AL FUEGO Y A LA MEMORIA LARGA.
+795 LAS CINCO PIEDRAS DE LA PRIMERA MAÑANA SE ESPARCIERON, PARA QUE NADIE PUDIERA POSEER EL ALBA EN SOLITARIO.
+796 EL TEMPLO ESPERA CINCO PIEDRAS SOLARES. HA ESPERADO MÁS POR MENOS.
+797 EL VALLE ES DISTINTO CADA VEZ QUE APARTAS LA VISTA. AHORA ES LO NORMAL. PROCURA NO APARTARLA DEMASIADO.
+798 LAS BAYAS QUE BRILLAN NO SON BAYAS. LAS SETAS QUE SON PÁLIDAS NO SON COMIDA.
+799 LOS ESPECTROS QUE QUEDAN SALEN DE NOCHE. NO ESTÁN ENFADADOS. TIENEN NOSTALGIA.
+800 EN ALGÚN LUGAR UNA NIÑA SIGUE TENIENDO UNA VELA EN LA VENTANA. LAS COSTUMBRES VIEJAS SON UNA FORMA DE AMOR.
+801 LOS RÍOS DE AQUÍ SON JÓVENES. RECUERDAN QUE SE LOS LLEVARON, Y NO QUIEREN HABLAR DE ELLO.
+802 CUANDO VOLVIÓ LA LUZ, ALGO BAJO LOS LAGOS SE DIO LA VUELTA EN SUEÑOS.
+803 Colocas las cinco piedras solares en el altar. Por un momento no pasa nada. Luego la luz de las piedras sube, y sigue subiendo.
+804 En lo alto, el sol se cierra, muy despacio, como un ojo. El mundo contiene el aliento.
+805 Y vuelve a abrirse. Más cálido. Más amable. Como si hubiera decidido algo sobre ti.
+806 Ya no queda nada que debas hacer. Solo queda la mañana, y lo que hagas con ella.
+807 UMBRA VALE necesita una terminal más grande.
+808 Al menos 60 x 17 celdas, se recomiendan 100 x 28 (ahora {} x {}).
+809 Agranda la ventana, o pulsa Q para salir.
+810 Valhondo, la aldea ahogada
+811 El campamento de Edrik
+812 Una estancia en la roca
+813 Los viejos escalones
+814 El prado de los ciervos
+815 El último verdor
+816 VIOLETA OCASO
+817 AZUL CENIZA
+818 VINO
+819 ASCUA
+820 ÍNDIGO
+821 TURQUESA HONDO
+822 HUESO DE PEREGRINO
+823 Tienes sed. Métete en agua dulce para beber.
+824 La lengua se te pega a los dientes. Necesitas agua, pronto.
+825 Tu garganta es polvo.
+826 La sed acabó contigo, en una tierra que antes tenía ríos.
+827 Tienes hambre. Come con G.
+828 El hambre te roe. Busca algo de comer.
+829 Tu estómago es un agujero vacío.
+830 El hambre acabó contigo en la mañana del mundo.
+831 Día {}.
+832 El sol parpadeó. Casi podrías jurarlo.
+833 Santuario Seco
+834 ¡Algo tira del sedal! ¡Pulsa E!
+835 Se escapó.
+836 Un ciervo yace muerto en el cauce seco. No llegó al agua.
+837 Huesos en el barro, limpios. Algo tenía más sed que él.
+838 Un zorro yace enroscado en una hondonada seca, como si durmiera. No duerme.
+839 Los espectros se derriten con la luz de la mañana.
+840 256 colores
+841 [A/D] elegir  [E] decidir
+842 [E] cerrar
+843 [E] seguir
+844 TU ZURRÓN
+845 Vigor {}/{}   Farol {}%
+846 Comida {}%   Agua {}%
+847 Nada más que el farol.
+848 (lleno)
+849 (vacío)
+850 (en la mano)
+851 [W/S] elegir   [E] usar   [I] cerrar
+852 CONTROLES
+853 WASD / flechas  Moverse. Camina hacia algo: hablar, rezar, golpear, beber.
+854 E / Enter       Usar lo de delante, pescar en el agua, página siguiente.
+855 I zurrón  J diario  M mapa  H raíz amarga  G comer  T beber  B hoguera
+857 COMBATE
+858 Choca con un enemigo para golpear. X cambia de arma; cada una es única.
+859 Espacio: salto atrás (Mayús+flecha: hacia ese lado), un instante a salvo.
+860 L abre el farol: los espectros arden y huyen; ciega a quien esté cerca.
+861 Un suelo que brilla avisa de un golpe. Apártate de él. F: una flecha.
+862 EL FAROL
+863 Su combustible se consume. Reza en un santuario encendido para rellenarlo.
+864 A menor llama, más osada la oscuridad. Los santuarios fríos piden aceite.
+865 NO SE PUEDE GUARDAR. La muerte es definitiva; el valle te olvida.
+866 Tras Ysh: caza, recolecta, pesca, cocina, y bebe mientras haya agua.
+867 [E] o [Esc] para volver
+868 DIARIO
+869 ENCARGOS {}/{}
+870 Nadie te ha pedido nada todavía. Habla con la gente.
+871 SECRETOS {}/{}
+872 Ninguno aún. El valle está lleno de ellos.
+873 {} h {} min
+874 {}   {}   enemigos en paz {}
+875 día {} ({})   cazados {}   peces {}
+876 [J] cerrar
+877 ámbar: tú
+878 turquesa: lo que buscas
+879 azul: santuarios
+880 blanco: bajadas
+881 pardo: tierra suelta
+882 oro: piedras solares
+883 azul: pozas hondas
+884 pálido: lugares
+885 [M] cerrar
+886 EL VALLE TE LLEVA
+887 LA OSCURIDAD TE LLEVA
+888 No se puede guardar. El valle te olvida.
+889 [ENTER] empezar de nuevo
+890 FAROL
+891 VIGOR
+892 COMIDA
+893 AGUA
+894 DÍA {} {}
+895 RÍOS {}%
+896 oculto - vigila el suelo
+897 su ojo está abierto
+898 ojo cerrado - {} sombras rondan [L]
+899 ojo cerrado - braseros {}/4
+900 urnas {}/4 intactas
+901 ha subido - golpea
+902 bajo el agua
+903 BRÚJULA
+904 PERLA
+905 {} aquí
+906 [G] comer [T] beber [F] arco [B] fuego [L] luz [X] arma [?] ayuda
+907 [Espacio] esquivar [L] luz [X] arma [I] zurrón [J] diario [M] mapa [?] ayuda
+908 EL FAROL MORIBUNDO
+909 [ENTER] empezar
+910 [?] ayuda
+911 [Q] salir
+912 A/D: dificultad.  W/S: capa.  L: idioma.  No se puede guardar.
+913 CAPA   <  {}  >
+914 [ENTER] salir a la mañana        [Q] marcharse
+915 FIN        [ENTER] volver al título        [Q] marcharse
+916 Grabado en la piedra, con tu propia letra: LO LOGRASTE. AHORA VIVE.
+917 ALBA
+918 MAÑANA
+919 DÍA
+920 OCASO
+921 NOCHE
+922 EL TÚMULO
+923 LA NAVE ANEGADA
+924 LA MINA DE LA ESTRELLA CAÍDA
+925 LA AGUJA HUECA
+926 EL VALLE DESPUÉS
+927 EL MANANTIAL
+928 ALDEA DE UMBRA
+929 BOSQUE DEL OCASO
+930 COLINAS DE LA ESTRELLA CAÍDA
+931 LA LAGUNA NEGRA
+932 EL TIZÓN
+933 EL BREZAL DE BARLOVENTO
+934 LA CIÉNAGA
+935 La aldea de Umbra. Aquí las lámparas se apagaron hace años.
+936 El Bosque del Ocaso. Aquí las sombras no pertenecen a nada.
+937 Las Colinas de la Estrella Caída. Las rocas aún recuerdan haber ardido.
+938 La Laguna Negra. El agua no refleja tu luz.
+939 El Tizón. Aquí la ceniza flota hacia arriba, si miras el tiempo suficiente.
+940 El Túmulo. El aire sabe a monedas viejas y a polvo más viejo aún.
+941 La Nave Anegada. En algún lugar de abajo, una campana suena bajo el agua.
+942 La Mina de la Estrella Caída. Las paredes relucen como si te miraran.
+943 La Aguja Hueca. Las paredes están tibias. Eso no está bien.
+944 De vuelta en el valle abierto. Aquí el aire es más suave.
+945 El Manantial. Las paredes sudan. En algún lugar de abajo, el agua respira.
+946 El Brezal de Barlovento. El viento viene del mar y nunca para. Nada crece más alto que tu rodilla, salvo los espinos, y esos se inclinan para apartarse de él.
+947 La Ciénaga. El suelo cede un poco a cada paso, y la niebla nunca acaba de levantarse. Quédate en los viejos tablones si puedes.
+948 Santuario del Túmulo
+949 Santuario de la Nave
+950 Santuario del Minero
+951 Último Santuario
+952 Santuario del Camino
+953 Santuario del Ciervo
+954 Santuario de la Laguna
+955 Santuario de la Colina
+956 Santuario Solitario
+957 Santuario del Tizón
+958 Santuario de la Capilla
+959 truecolor
+960 Sonido: música y efectos.
+961 Sonido: solo efectos.
+962 Sonido: apagado.
+963 Sin sonido: no se encontró ningún dispositivo de audio.
+965 Volumen: {}/10.
+967 ¿Dejar el valle? No se guarda nada. [Q] otra vez
+968 PAUSA   [P] seguir
+969 PAUSA
+970 [Esc] volver
+971 [E] más
+972 C colores   V sonido   , / . volumen   + / - brillo
+973 P pausa   Esc saltar una conversación   Q salir (pregunta una vez)
+
+# Forms. the: with the article; to: with "a" (whom you strike); a: one of them.
+@shade|the = el espectro
+@shade|to = al espectro
+@hollowed one|the = el vaciado
+@hollowed one|to = al vaciado
+@spawn of Ysh|the = el engendro de Ysh
+@spawn of Ysh|to = al engendro de Ysh
+@barrow wight|the = el tumulario
+@barrow wight|to = al tumulario
+@drowned one|the = el ahogado
+@drowned one|to = al ahogado
+@mine crawler|the = el reptador de la mina
+@mine crawler|to = al reptador de la mina
+@Antlered Man|the = el Hombre Astado
+@Antlered Man|to = al Hombre Astado
+@shrine mimic|the = el santuario falso
+@shrine mimic|to = al santuario falso
+@Barrow King|the = el Rey del Túmulo
+@Barrow King|to = al Rey del Túmulo
+@Mother of the Mere|the = la Madre de la Laguna
+@Mother of the Mere|to = a la Madre de la Laguna
+@Burrower|the = el Horadador
+@Burrower|to = al Horadador
+@deer|the = el ciervo
+@deer|to = al ciervo
+@rabbit|the = el conejo
+@rabbit|to = al conejo
+@fox|the = el zorro
+@fox|to = al zorro
+@boar|the = el jabalí
+@boar|to = al jabalí
+@wolf|the = el lobo
+@wolf|to = al lobo
+@bear|the = el oso
+@bear|to = al oso
+@bird|the = el pájaro
+@bird|to = al pájaro
+@thirsting husk|the = la cáscara sedienta
+@thirsting husk|to = a la cáscara sedienta
+@brine leech|the = la sanguijuela de salmuera
+@brine leech|to = a la sanguijuela de salmuera
+@ash moth|the = la polilla de ceniza
+@ash moth|to = a la polilla de ceniza
+@shadow of Ysh|the = la sombra de Ysh
+@shadow of Ysh|to = a la sombra de Ysh
+@Grave-Iron Blade|the = la hoja de hierro sepulcral
+@Silver Knife|the = el cuchillo de plata
+@Charon's Oar|the = el remo de Caronte
+@Starforged Blade|the = la hoja estelar
+@Cooked Meat|the = la carne asada
+@Cooked Fish|the = el pescado asado
+@Berries|the = las bayas
+@Brown Cap|the = la seta parda
+@Brown Cap|a = una seta parda
+@Ghost Cap|a = una seta pálida

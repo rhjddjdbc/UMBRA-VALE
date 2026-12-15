@@ -1,0 +1,173 @@
+  0:00.50  SOUND EFFECTS
+  0:00.50  Steps on grass
+  0:03.36  Steps on stone
+  0:06.22  Steps in shallow water
+  0:09.08  Steps on planks
+  0:11.94  Steps in the bog
+  0:14.80  Steps on sand
+  0:17.66  Walking into a wall
+  0:18.44  Knocking on a door
+  0:19.30  An anvil
+  0:20.62  A window pane
+  0:21.51  A bush
+  0:22.45  A banner
+  0:23.30  A blow against rotten boards
+  0:24.28  A blow against a cracked wall
+  0:25.37  Menu: move
+  0:26.14  Menu: open the pack
+  0:26.99  Menu: close
+  0:27.84  Menu: confirm
+  0:28.74  A page turns
+  0:29.52  Someone turns to you
+  0:30.42  Typewriter: the story (and stones, books)
+  0:33.30  Typewriter: Tobin
+  0:36.52  Typewriter: the Grey Hart
+  0:39.96  Typewriter: Elder Maren
+  0:43.19  Typewriter: Bram
+  0:46.31  Typewriter: Sister Ilse
+  0:49.53  Typewriter: Hester, the Herbwife
+  0:52.67  Typewriter: Wren
+  0:55.75  Typewriter: a shade (muffled)
+  0:59.58  Typewriter: a god
+  1:03.56  Typewriter: a capital (the shift key)
+  1:05.46  Typewriter: the space bar
+  1:07.36  Typewriter: a mark
+  1:09.26  Soot
+  1:10.26  Swing: bare hands
+  1:11.09  Swing: grave iron
+  1:11.96  Swing: silver knife
+  1:12.76  Swing: Charon's oar
+  1:13.76  Swing: star iron
+  1:14.92  Hit: bare hands
+  1:15.71  Hit: grave iron
+  1:16.57  Hit: silver knife
+  1:17.54  Hit: Charon's oar
+  1:18.38  Hit: star iron
+  1:19.47  A blow passes through a shadow
+  1:20.45  You are hurt
+  1:21.37  A heavy blow hits you
+  1:22.50  A shade is unmade
+  1:23.75  A beast falls
+  1:24.96  Bones fall apart
+  1:26.18  Something small bursts
+  1:27.03  A guardian falls
+  1:30.16  Wolf: growl
+  1:31.61  Wolf: yelp
+  1:32.60  Wolf: bite
+  1:33.52  Bear: roar
+  1:35.22  Bear: hurt
+  1:36.30  Boar: grunt
+  1:37.30  Boar: squeal
+  1:38.11  Fox: bark
+  1:39.30  Deer: bleat
+  1:40.12  Rabbit: squeak
+  1:40.93  Bird: squawk
+  1:41.77  Birds take wing
+  1:43.12  The dead: groan
+  1:44.72  The dead: hurt
+  1:45.76  The dead: a blow
+  1:46.73  A shade: it has seen you
+  1:48.08  A shade: its touch
+  1:49.10  The Antlered Man: bellow
+  1:51.00  The Barrow King raises his sword
+  1:53.17  Something huge
+  1:55.17  Crawlers: chitter
+  1:56.20  Crawlers: bite
+  1:57.01  The ground trembles
+  1:58.46  Dodge
+  1:59.37  The lantern opens
+  2:00.74  The flame is too weak
+  2:01.63  The lantern gutters
+  2:02.84  The lantern goes out
+  2:04.84  Prayer at a shrine
+  2:08.88  A cold shrine is lit
+  2:12.62  A brazier takes the flame
+  2:14.82  Ysh swallows a brazier
+  2:16.20  Pick up: a plant
+  2:17.14  Pick up: coins
+  2:18.08  Pick up: paper
+  2:19.02  Pick up: glass
+  2:20.01  Pick up: iron
+  2:21.13  Pick up: a stone
+  2:22.07  Pick up: wood
+  2:23.01  Something precious
+  2:24.67  A secret
+  2:26.93  A side quest is done
+  2:29.14  A place is found
+  2:31.34  A chest creaks open
+  2:32.59  Digging
+  2:33.85  A pick on star iron
+  2:34.98  A wall crumbles
+  2:36.60  The stone gate opens
+  2:39.23  A key turns, an iron door
+  2:41.33  Stairs into the dark
+  2:42.93  A bell
+  2:49.66  A bell under the lake
+  2:55.79  Cast the line
+  2:57.14  A bite
+  2:58.08  A fish!
+  2:59.44  It got away
+  3:00.31  Drink
+  3:02.13  Eat
+  3:03.25  Chew bitterroot
+  3:04.99  Hunger
+  3:06.69  Thirst
+  3:07.93  Flint, steel, a campfire
+  3:10.23  Cooking
+  3:12.03  The bow
+  3:12.92  An arrow hits
+  3:13.79  A splash
+  3:15.46  Draw a blade
+  3:16.85  Take up the oar
+  3:17.80  The eye of Ysh opens
+  3:20.50  Ysh
+  3:22.50  The dead answer
+  3:24.54  Nhal shrieks
+  3:26.24  An urn cracks
+  3:27.74  An urn bursts
+  3:30.09  Nhal drinks
+  3:31.84  Death
+  3:40.47  A new game
+  3:47.54  Dawn
+  3:53.34  A moth at the glass
+  3:54.28  The ferry
+  3:57.75  A wolf growls: beside you, then further and further off
+  4:05.15  THE SOUNDS OF PLACES
+  4:05.15  Wind
+  4:15.15  Leaves in the wind
+  4:24.15  Drips in a cave
+  4:33.15  Rain
+  4:42.15  Birds in the morning
+  4:56.15  Crickets
+  5:04.15  Frogs
+  5:14.15  An owl
+  5:21.15  A wolf, far away
+  5:28.15  Cicadas in the heat
+  5:37.15  Something old creaks
+  5:43.15  A heartbeat
+  5:50.15  Water close by
+  5:59.15  A fire close by
+  6:11.65  MUSIC
+  6:11.65  the title: the lullaby
+  6:49.65  Umbra Village
+  7:11.65  Duskwood at night
+  7:37.65  a fight against the dark
+  8:01.65  the Barrow, the Nave, the Mine
+  8:23.65  the Barrow King
+  8:47.65  the Mother of the Mere
+  9:11.65  the Burrower
+  9:33.65  the Hollow Spire
+  9:51.65  Ysh, the waking god
+ 10:13.65  the morning
+ 10:37.65  the Windward Heath
+ 10:55.65  the Fen
+ 11:15.65  the open world at night
+ 11:41.65  the drought
+ 12:03.65  the Wellspring
+ 12:23.65  Nhal, who keeps the water
+ 12:43.65  the rain
+ 13:03.65  death
+ 13:13.65  the dawn: the lullaby in major
+ 13:57.65  MUSIC CHANGES
+ 13:57.65  Umbra Village; a fight breaks out and ends
+ 14:49.65  The morning; the world dries out

@@ -1,0 +1,1071 @@
+# UMBRA VALE - Deutsch. Each line: the number of an English text in en.txt, a space, the translation.
+# {} takes the pieces in order; {2} the second; {2:acc} its form from the @ lines below.
+1 {1:Nom} geht auf dich los.
+2 Ein Schemen streift dich. Kälte sickert in die Laterne.
+3 Der Ausgehöhlte schlägt zu.
+4 Die Zähne der Brut finden dich.
+5 Die kalte Hand eines Grabunholds schließt sich um dich.
+6 Der Ertrunkene zerrt mit nassen Fingern an dir.
+7 Ein Kriecher beißt dich.
+8 Der Geweihmann reißt dich mit seinem Geweih.
+9 Der falsche Schrein beißt zu.
+10 Das Schwert des Grabkönigs fällt auf dich.
+11 Die Mutter des Weihers zerdrückt dich in kalten Armen.
+12 Die Zähne des Wühlers mahlen sich in dich.
+13 Der Fuchs beißt dich.
+14 Der Keiler schlitzt dich auf.
+15 Wolfszähne finden dich.
+16 Der Bär zerfleischt dich.
+17 Eine dürstende Hülle kratzt mit trockenen Händen nach dir.
+18 Ein Salzegel saugt sich an dir fest. Dein Durst wächst.
+19 Der Schatten von Ysh geht durch dich hindurch. Deine Flamme schrumpft.
+20 Etwas trifft dich.
+21 Eine Aschenmotte schlägt gegen das Glas deiner Laterne. Die Flamme erschauert.
+22 Von einem Schemen zerrissen.
+23 Von einem Ausgehöhlten niedergestreckt.
+24 Von der Brut Yshs gefressen.
+25 Von einem Grabunhold geholt.
+26 Von den Ertrunkenen hinabgezogen.
+27 In der Sternfallmine zu Tode gebissen.
+28 Vom Geweihmann getötet.
+29 Gefressen von einem Schrein, der kein Schrein war.
+30 Vom Grabkönig erschlagen.
+31 Von der Mutter des Weihers ertränkt.
+32 Vom Wühler verschlungen.
+33 Von einem Fuchs getötet. Irgendwie.
+34 Von einem Keiler aufgeschlitzt.
+35 Von Wölfen gehetzt.
+36 Von einem Bären zerfleischt.
+37 Von einer dürstenden Hülle ausgedörrt.
+38 Von Salzegeln ausgesaugt.
+39 Vom Schatten Yshs aufgelöst.
+40 Niedergestreckt.
+41 Der Grabkönig hebt die Hand. Die Toten antworten.
+42 Von den Toten des Grabkönigs in die Erde gezogen.
+43 Der Boden des Hügelgrabs wird kalt unter deinen Füßen.
+44 Die Mutter des Weihers steigt aus dem schwarzen Wasser.
+45 Der Boden wölbt sich unter deinen Füßen.
+46 Der Wühler taucht in den Fels.
+47 Das Geweih des Geweihmanns durchbohrt dich.
+48 Die Hauer des Keilers reißen dich auf.
+49 Die Pranke des Bären wirft dich zu Boden.
+50 Das Schwert des Grabkönigs beißt tief.
+51 Die trockenen Hände der Hülle schließen sich um dich.
+52 Die Fäuste des Ausgehöhlten krachen auf dich nieder.
+53 Ein Tentakel stürzt auf dich nieder wie ein fallender Baum.
+54 Eine Wand aus Wasser schmettert in dich.
+55 Grabeskalte Hände brechen aus dem Boden.
+56 Das schwarze Wasser bricht unter dir hervor.
+57 Der Wühler bricht unter dir hervor.
+58 Etwas trifft dich von unten.
+59 Der Pfeil verschwindet im Dunkel der Grube.
+60 Der Pfeil klatscht in den Teich und sinkt.
+61 Dein Pfeil fährt durch den Schatten. Nur Licht kann ihn auflösen. (L)
+62 Dein Hieb fährt durch den Schatten. Nur Licht kann ihn auflösen. (L)
+63 Dein Pfeil trifft {1:acc}.
+64 {1:Nom} streift {2:acc} kaum. Schatten verlangen Grabeisen oder Sternenlicht.
+65 Du triffst {1:acc}.
+66 Vom Geweihmann durchbohrt.
+67 Von einem anstürmenden Keiler aufgeschlitzt.
+68 Vom Grabkönig niedergehauen.
+69 Der Geweihmann senkt sein Geweih. Weich aus!
+70 Der Keiler scharrt mit den Hufen. Weich aus!
+71 Der Bär richtet sich auf. Zurück!
+72 Der Grabkönig hebt sein Schwert. Zurück!
+73 Die Flamme ist zu schwach, um die Laterne zu öffnen. Stell dich zu einer brennenden Feuerschale: ihr bleiches Feuer leiht dir Licht.
+74 Die Flamme ist zu schwach, um die Laterne zu öffnen.
+75 Das bleiche Feuer strömt durch deine Laterne und löst den Schatten Yshs auf.
+76 Das Licht löst den Schatten Yshs auf.
+77 Das bleiche Feuer strömt durch deine offene Laterne.
+78 Du öffnest die Laterne. Licht flutet hinaus, und die Schemen weichen zurück.
+79 Du öffnest die Laterne. Licht flutet hinaus.
+80 Der Schemen zerfällt wie Rauch im Regen.
+81 Der Ausgehöhlte seufzt und liegt still.
+82 Die Brut platzt und ist fort.
+83 Der Grabunhold klappert zu einem Knochenhaufen zusammen.
+84 Der Ertrunkene versinkt im Boden wie Wasser.
+85 Der Kriecher rollt sich ein und regt sich nicht mehr.
+86 Die Hülle zerfällt zu Salz und Staub.
+87 Der Egel platzt zu Salzlake.
+88 Die Aschenmotte flammt auf und rieselt als Staub herab.
+89 Der Schatten Yshs zerfließt im Licht wie Tinte im Wasser.
+90 Der falsche Schrein erbebt und stirbt. Er hinterlässt einen Zahn.
+91 Der Geweihmann fällt ohne einen Laut. Brams Axt klirrt aus seinem Griff.
+92 Der Grabkönig zerfällt zu Staub, mitsamt der Krone. Etwas Kaltes, Helles bleibt zurück.
+93 Die Mutter des Weihers sinkt und flüstert einen Namen, den du nicht kennst: Nhal. Etwas Schwarzes, Nasses gleitet ihr aus der Hand, und das Wasser trägt es fort. Etwas Kaltes, Helles bleibt zurück.
+94 Der Wühler bäumt sich einmal auf und liegt still. In seinem Bauch brennt etwas kalt.
+95 {1:Nom} fällt. Nichts als Rippen und Durst.
+96 {1:Nom} fällt.
+97 Deine Klinge gleitet an seiner träumenden Haut ab. Seine Schatten halten das Auge geschlossen. Löse sie mit Licht auf! (L)
+98 Deine Klinge gleitet an seiner träumenden Haut ab. Das Auge ist geschlossen.
+99 Yshs Schatten reißt sich von ihm los, dreifach. Hinter ihnen schließt sich das Auge. Nur Licht kann sie auflösen. (L)
+100 Das Auge weint schwarzes Licht.
+101 Ysh erbebt. Die Wände beben mit.
+102 Etwas Gewaltiges zuckt zusammen.
+103 Der letzte Schatten ist aufgelöst. Das Auge kann sich wieder öffnen.
+104 Von einem Tentakel Yshs zermalmt.
+105 Etwas kriecht aus den Wänden.
+106 Ysh atmet ein. Das Licht neigt sich ihm zu.
+107 Das bleiche Feuer schützt deine Flamme.
+108 Deine Flamme wird dünn gezogen. Die Laterne verblasst.
+109 Es verschluckt das Feuer einer Schale. Das Auge beginnt sich zu schließen.
+110 Die Urne bekommt einen Sprung. Darin tobt ein Fluss und will hinaus.
+111 Der letzte Fluss reißt sich los. Nhal windet sich in seinem schrumpfenden Teich. Bald muss es auftauchen, um zu atmen.
+112 Die Urne birst. Ein Fluss braust heraus und die Wände hinauf, dem Licht entgegen. (noch {})
+113 Deine Klinge schneidet nur Wasser. Nhal liegt tief, und seine Urnen halten es oben.
+114 Deine Klinge schneidet nur Wasser. Warte, bis es auftaucht.
+115 Nhal schreit und taucht ab. Zwei Flüsse rinnen die Wände hinab in ihre Urnen zurück. Zerbrich sie noch einmal!
+116 Nhal taucht ab und zieht bleiches Blut hinter sich her.
+117 Nhal kreischt wie Wind über einem Brunnen.
+118 Bleiches Blut trübt den Teich.
+119 Nhal rollt sich enger um den Rest seines Wassers.
+120 Nhal sinkt zurück in den Teich.
+121 Nhal taucht auf und schnappt nach Luft wie ein Fisch am trockenen Ufer. Schlag jetzt zu!
+122 In der Urquelle von einer Wand aus Wasser zermalmt.
+123 Nhal trinkt. Die Luft wird trocken wie Papier.
+124 Der Fluss aus der zerbrochenen Urne hält dich nass.
+125 In dir ist kein Wasser mehr, das man nehmen könnte.
+126 Von Nhal leergetrunken.
+127 Dein Mund wird zu Staub.
+128 Ein Salzegel gleitet aus dem Teich.
+129 Schemen
+130 Ausgehöhlter
+131 Brut von Ysh
+132 Grabunhold
+133 Ertrunkener
+134 Stollenkriecher
+135 Geweihmann
+136 Falscher Schrein
+137 Grabkönig
+138 Mutter des Weihers
+139 Wühler
+140 Reh
+141 Hase
+142 Fuchs
+143 Keiler
+144 Wolf
+145 Bär
+146 Vogel
+147 Dürstende Hülle
+148 Salzegel
+149 Aschenmotte
+150 Schatten von Ysh
+151 LEICHT
+152 MITTEL
+153 SCHWER
+154 WAHNSINN
+155 Mehr Kraft, eine geduldige Flamme, ein sanfteres Dunkel. Der Tod bleibt endgültig.
+156 Das Tal, wie es gemeint war. Der Tod ist endgültig.
+157 Weniger Kraft, eine hungrige Flamme, kühnere Schemen, schärfere Zähne.
+158 Sechs Kraft. Eine gierige Flamme. Alles jagt dich. Viel Glück.
+159 Geheimnis entdeckt: {} ({}/{}).
+160 O
+161 SO
+162 S
+163 SW
+164 W
+165 NW
+166 N
+167 NO
+168 Farbmodus: {}.
+169 Helligkeit {}%.
+170 Die Laterne erinnert sich an den Mond.
+171 Du holst die Schnur ein.
+172 Neue Aufgabe: {}
+173 Erhalten: {} x{}.
+174 Erhalten: {}.
+175 Nebenaufgabe: {}. (J für dein Tagebuch)
+176 Nebenaufgabe erfüllt: {} ({}/{}).
+177 Deine Kraft wächst. (höchstens {})
+178 Deine Laterne fasst jetzt mehr Öl.
+179 Kalte Schreine erinnern sich an die Flamme: {}.
+180 Charon rudert dich wortlos über das schwarze Wasser.
+181 Charon rudert dich zurück ans Ufer.
+182 Du hältst ihm den Wasserschlauch ans Maul. Es trinkt und trinkt, und nach langer Zeit kommt es wieder auf die Beine.
+183 Dein Wasserschlauch ist leer.
+184 Das Dunkel hat dich geholt.
+185 Ysh schreit ohne einen Laut.
+186 {}   Zeit im Tal: {} h {} min {} s
+187 Nebenaufgaben {}/{}   Geheimnisse {}/{}   Zur Ruhe gebettet {}
+188 Nhal wurde erschlagen
+189 Nhal hat die Perle seiner Tochter
+190 Tage {}   Tiere erlegt {}   Fische {}   {}
+191 Tage {}   Tiere erlegt {}   Fische {}   Sonnensteine {}/5
+192 Im Dorf Umbra brennt eine Kerze in einem Fenster. Jemand wartet noch.
+193 Im Dorf Umbra sitzt ein Kind an einem dunklen Fenster und wartet noch.
+194 Morgenschrein
+195 Das Dunkel nagt an dir.
+196 Das Dunkel nagte an einer leeren Laterne.
+197 Deine Laterne flackert. Such einen Schrein.
+198 Die Flamme ist fast erloschen. Die Schatten werden kühn.
+199 Die Laterne erlischt. Etwas im Dunkel bemerkt es.
+200 Du nimmst {1:acc} zur Hand. (X wechselt die Waffe)
+201 Du steckst {1:acc} weg. (X wechselt die Waffe)
+202 Du trägst keine Waffe. Nur deine Hände.
+203 {1:Nom} ist die einzige Waffe, die du trägst.
+204 Du nimmst {1:acc} zur Hand.
+205 Irgendwo weit über der Urquelle beginnt es zu regnen.
+206 Salzwasser. Es würde deinen Durst nur schlimmer machen.
+207 Der Schlüssel dreht sich. Kalte Luft atmet aus dem Hügelgrab.
+208 Eine eiserne Tür, verschlossen. Tobin, der Totengräber, verwahrt den Schlüssel zum Hügelgrab.
+209 Ein Tisch, für zwei gedeckt
+210 Ein Menhir
+211 Gemeißelte Buchstaben verschieben sich, während du hinsiehst. Sie lauten {}:{}:{}. Genau so lange bist du schon im Tal. Der Stein dürfte das nicht wissen.
+212 Die fünf Sonnensteine werden warm. Die Tempeltür öffnet sich mit einem Seufzen.
+213 Die Tempeltür ist versiegelt. Fünf Mulden im Stein warten auf etwas Warmes. ({}/5)
+214 DER TEMPEL DER DÄMMERUNG
+215 Der Morgen gehört dir. Geh, wohin du willst.
+216 Der Altar ist warm und leer und zufrieden.
+217 Ein kalter Altar mit fünf runden Mulden.
+218 Die steinernen Motten der Statue entfalten ihre Flügel und verneigen sich vor deinem Amulett.
+219 Die Statue einer Motte. Ihre Flügel sind gefaltet, als warte sie auf jemanden, den sie kennt.
+220 Von tief unten eine Stimme: HÖR AUF ZU KLOPFEN. MANCHE VON UNS WOLLEN SCHLAFEN.
+221 Wieder die Stimme, nass und fern: ...wenn das Licht zurückkommt... werde ich so durstig sein...
+222 Der Brunnen ist trocken. Tief unten glänzt etwas, dann blinzelt es.
+223 Du pflückst eine Handvoll Beeren.
+224 Gespaltenes Holz, zum Trocknen gestapelt. Jemand wollte es wieder holen.
+225 Ein Findling, von tausend Jahren Wind gerundet. Auf der Seite, die die Sonne fand, ist er warm.
+226 Ein Steinmann, ein Stein für jeden Wanderer, den der Wind nahm. Du legst einen dazu. Das scheint nur gerecht.
+227 Ein Weißdorn, vom Wind flach gebogen. Er wächst schon so lange so, dass er vergessen hat, wie man steht.
+228 Ein ertrunkener Baum, schwarz und weich wie Kuchen. Er ist länger tot, als du lebst.
+229 Eine abgewetzte Kirchenbank. Das Holz ist blank, wo Hände geruht haben.
+230 Ein verblichenes Banner. Sein Zeichen ist ein geschlossenes Auge.
+231 Die Tür ist von innen verriegelt.
+232 Drinnen ist es dunkel. Jemand sitzt dort, ganz still.
+233 Hinter dem Glas brennt eine kalte Kerze.
+234 Das schwarze Wasser spiegelt dein Licht nicht.
+235 Das Meer geht weiter, grau und geduldig, über den Rand von allem hinaus.
+236 Klares Wasser. Geh hinein, um zu trinken. Mit einer Angel könntest du hier fischen (E).
+237 Der letzte Teich der Welt. Er ist ganz still.
+238 Ein Menhir. Die Ritzungen schmerzen beim Hinsehen.
+239 Der Boden endet. Darunter ist nur noch mehr Nacht.
+240 Der Stein ist warm, und ganz schwach pulsiert er.
+241 Die Säule ist glitschig, als würde sie schwitzen.
+242 Garricks Amboss. Kalt, aber nicht tot.
+243 Ein Steinsarg. Der Deckel steht einen Spalt offen. Du beschließt, nicht nachzusehen.
+244 Eine ertrunkene Glocke, grün vor Alter. Ohne ihren Klöppel kann sie nur summen.
+245 Ein Kristall aus gefallenem Sternenlicht, der vor sich hin summt.
+246 Zu steil zum Klettern.
+247 Du pflückst eine leuchtende Nachtkappe. ({})
+248 Du pflückst {1:a}.
+249 Hier ist nichts. Du hast trotzdem nachgesehen. Respekt.
+250 Das Fenn, oder was davon übrig ist. Der Torf ist in tausend schwarze Schollen zersprungen. Nichts quakt.
+251 Die Windheide. Der Wind ist jetzt heiß, und er trägt Staub statt Regen.
+252 Du hebst einen Flammensplitter auf. Kalt wie Sternenlicht. ({}/3)
+253 Zwischen den Knochen: ein angelaufenes silbernes Medaillon. Ein kleines Auge ist in den Deckel geritzt.
+254 Bleiches Glas, kalt wie der Mond. Du setzt es in deine Laterne ein.
+255 Eine kleine Holzente, die am Rand des schwarzen Wassers schaukelt. Sie quietscht.
+256 Ein Sonnenstein, warm wie eine gehaltene Hand. ({}/5)
+257 Du hebst {} Pfeile auf.
+258 Du hebst einen Pfeil auf.
+259 Eine Tagebuchseite, in zittriger Schrift. ({}/3)
+260 Eine Tagebuchseite
+261 Die schwarze Perle der Mutter des Weihers, zwischen den Steinen angespült. Sie ist nass, und sie bleibt nass.
+262 Ein voller Wasserschlauch. Trink daraus mit T. Er füllt sich, wenn du an frischem Wasser trinkst.
+263 Eine Grabmünze mit einem Auge auf beiden Seiten. ({})
+264 Ein braunes Buch voller Namen. Tobins Handschrift.
+265 Der eiserne Klöppel der Glocke. Er summt in deiner Hand.
+266 Eine silberne Haarnadel mit einem winzigen geritzten Auge, im Staub.
+267 Marens Sternglas, ein kleines Messingfernrohr, kalt vom Tau.
+268 Gefunden: {} x{}.
+269 Gefunden: {}.
+270 Der Schrein öffnet ein Maul voller Zähne.
+271 Du kniest {1:at} nieder. Sein Becken hält ein wenig Regen. Du trinkst, und die Laterne trinkt mit.
+272 Du kniest {1:at} nieder. Die Laterne trinkt. Du ruhst.
+273 Du gießt Öl über {1:acc}. Eine bleiche Flamme erinnert sich an sich selbst.
+274 {1:Nom} ist kalt. Er braucht Schreinöl, um sich an die Flamme zu erinnern.
+275 Du füllst die Waldmannsflasche am Schrein.
+276 Die Feuerschale brennt bleich. Die Grube weicht vor ihr zurück.
+277 Eine kalte Feuerschale aus schwarzem Eisen.
+278 Deine Laterne ist zu schwach, um ihre Flamme zu teilen.
+279 Vier bleiche Feuer. Ysh erbebt, und sein Auge beginnt sich zu öffnen.
+280 Die Schale nimmt deine Flamme. Sie brennt bleich. Noch {}.
+281 Die drei Splitter schmelzen in das Siegel wie Reif in eine Handfläche. Das Tor öffnet sich.
+282 Ein versiegeltes Tor aus schwarzem Stein mit drei kalten Mulden. Dahinter atmet etwas langsam. ({}/3 Splitter)
+283 Eine Ader aus glitzerndem Sterneisen. Du bräuchtest eine Spitzhacke.
+284 Die morschen Bretter knarren.
+285 Die rissige Wand verschiebt sich. Dahinter klingt es hohl.
+286 Funken sprühen aus der Ader.
+287 Die Bretter geben nach. Ein Schacht führt hinab in die Sternfallmine.
+288 Die Wand zerbröckelt. Dahinter war die ganze Zeit ein Raum.
+289 Ein Brocken Sterneisen bricht heraus. ({})
+290 Die Erde hier ist locker, als wäre etwas vergraben. Du bräuchtest eine Schaufel.
+291 Du gräbst. Hier lag vergraben: {}.
+292 Die Truhe knarrt auf: {}.
+293 Die Worte sind zu verwittert, um sie zu lesen.
+294 Die Kapelle der kleinen Lichter
+295 Ein Lesepult
+296 Ein Hackklotz
+297 Ein alter Stein
+298 Die Stimme der Glocke rollt über das trockene Land davon, und nichts antwortet.
+299 Die Glocke von Niedertal
+300 Du kochst über dem Feuer: {} Fleisch, {} Fisch. Es riecht nach Zuhause.
+301 Das Feuer ist warm. Du ruhst einen Moment.
+302 Das Feuer knistert. Wölfe mögen kein Feuer.
+303 Der Ring des ersten Morgens
+304 Deine Laterne ist voll vom ersten Licht. (M: der See, den dir die Schatten zeigten)
+305 Der gestürzte Wachturm
+306 Du steigst, was von der Treppe übrig ist, bis keine Treppe mehr kommt.
+307 Das Land unter dir ist jetzt auf deiner Karte. (M)
+308 Du hast keine Bitterwurz.
+309 Du bist nicht verletzt. Heb sie auf.
+310 Du kaust die Bitterwurz. Sie schmeckt nach Erde und altem Regen.
+311 Du hast nichts zu essen.
+312 Du hast keinen Hunger. Das Dunkel ist alles, was du schmeckst.
+313 Du bist satt.
+314 Eine Geisterkappe gegessen. Die Bleichen sind kein Essen.
+315 Du isst die Geisterkappe. Alles wird sehr still und sehr falsch.
+316 Ein kranker Fisch aus einem sterbenden See.
+317 Du isst den kranken Fisch. Das hättest du nicht tun sollen.
+318 Du isst den kranken Fisch. Er schmeckt nach Schlamm und nach nichts.
+319 Rohes Fleisch, ein schwacher Magen und Pech.
+320 Du isst es roh. Dein Magen dreht sich um.
+321 Du isst es roh. Es hätte schlimmer sein können.
+322 Du isst {1:acc}.
+323 Öl brennt nur auf einem kalten Schrein wahr. Stell dich daneben.
+324 Du kippst die Flasche in deine Laterne. Die Flamme richtet sich auf.
+325 Die Flasche ist leer. Füll sie an einem brennenden Schrein.
+326 Du fiederst drei Pfeile aus zwei Federn. ({} Pfeile)
+327 Du brauchst zwei Federn, um Pfeile zu fiedern.
+328 Du hältst {1:acc} bereits. {2}
+329 Du fütterst die Laterne mit Fett. Sie qualmt, dann brennt sie heller.
+330 Du hast keinen Bogen. Bram, der Holzfäller, hatte einmal einen.
+331 Keine Pfeile mehr.
+332 Du hast nichts, um Feuer zu machen.
+333 Hier würde nichts für dich brennen. Nicht in diesem Dunkel.
+334 Deine Hände sind noch wund vom letzten Feuer. Gib ihnen einen Moment.
+335 Dort kannst du kein Feuer machen.
+336 Du schlägst den Feuerstein. Ein kleines Feuer fängt. Koch daran mit E.
+337 In diesem Wasser lebt nichts. Nichts, was du fangen wollen würdest.
+338 Du wirfst die Schnur aus. Im warmen, stillen Wasser regt sich nichts.
+339 Du wirfst die Schnur aus. Warte auf einen Biss, dann drück E.
+340 Du trinkst aus dem letzten Teich. Das Wasser schmeckt nach den Tränen eines anderen.
+341 Du trinkst. Das Wasser ist warm und schmeckt nach Schlamm.
+342 Das Wasser ist kalt und klar. Du hast keinen Durst.
+343 Du trinkst tief. Das Wasser ist kalt und klar.
+344 Du hast nichts, woraus du trinken könntest.
+345 Du hast keinen Durst. Nicht hier, noch nicht.
+346 Der Wasserschlauch ist leer. Füll ihn, indem du an frischem Wasser oder einem Schrein trinkst.
+347 Du hast keinen Durst.
+348 Du trinkst aus dem Wasserschlauch. (noch {})
+349 Ein Fisch. Vielleicht der letzte. Du hältst ihn einen Moment, dann lässt du ihn gehen.
+350 Du ziehst einen grauäugigen, trägen Fisch heraus. Das Wasser macht sie krank.
+351 Ein Fisch! Silbern und wütend. Brat ihn an einem Feuer.
+352 Du holst einen leeren Haken ein.
+353 Die Laterne wird abgestellt. Leb wohl.
+354 Laternenöl
+355 Flammensplitter
+356 Bitterwurz
+357 Angelaufenes Medaillon
+358 Mottenamulett
+359 Grabeisenklinge
+360 Sternklinge
+361 Hügelgrabschlüssel
+362 Grabmünze
+363 Nachtkappe
+364 Sterneisen
+365 Rostige Spitzhacke
+366 Tobins Schaufel
+367 Tobins Totenbuch
+368 Brams Axt
+369 Jagdbogen
+370 Pfeil
+371 Waldmannsflasche
+372 Glockenklöppel
+373 Tagebuchseite
+374 Pilgerkompass
+375 Silberne Haarnadel
+376 Marens Sternglas
+377 Mondglas
+378 Ersatzdocht
+379 Tote Maus
+380 Holzente
+381 Schreinzahn
+382 Rohes Fleisch
+383 Gebratenes Fleisch
+384 Beeren
+385 Braunkappe
+386 Geisterkappe
+387 Roher Fisch
+388 Gebratener Fisch
+389 Tierfett
+390 Angelrute
+391 Zunderdose
+392 Feder
+393 Sonnenstein
+394 Wolfszahn
+395 Flaschenpost
+396 Weiherperle
+397 Wasserschlauch
+398 Kranker Fisch
+399 Silbermesser
+400 Charons Ruder
+401 Schreinöl in einer trüben Flasche. Gieß es über einen kalten Wegschrein, um ihn neu zu entzünden.
+402 Ein Splitter gefallenen Sternenfeuers, kalt bei Berührung. Das Siegel des Turms verlangt drei.
+403 Eine bleiche, bittere Wurzel. Kau sie, um Kraft zurückzugewinnen. (Taste H)
+404 Silber, schwarz angelaufen. Ein kleines Auge ist in den Deckel geritzt. Es lässt sich nicht öffnen.
+405 Getrocknete Mottenflügel an einem Faden. Aschenmotten lassen deine Flamme in Ruhe, und deine Laterne brennt langsamer.
+406 Eine krumme Klinge, aus Sargnägeln geschlagen. Schemen fürchten sie: sie beißt Schatten mit voller Kraft. (X wechselt)
+407 Sterneisen. Der härteste Hieb; jeder Schlag blitzt auf und betäubt und kostet ein wenig Öl.
+408 Ein schwerer eiserner Schlüssel, kalt von zwanzig Jahren in der Tasche eines Totengräbers.
+409 Eine alte Münze mit einem Auge auf beiden Seiten. Charon, der Fährmann, will sechs.
+410 Ein leuchtender Pilz vom Waldboden. Hester will sechs.
+411 Ein schwerer Brocken Eisen, der vom Himmel fiel. Garrick will drei.
+412 Garricks alte Spitzhacke. Schlag damit gegen glitzernde Adern in den Minenwänden.
+413 Tobins Schaufel. Geh in lockere Erde, um auszugraben, was vergraben wurde.
+414 Ein braunes Buch voller Namen, in Tobins sorgfältiger Hand.
+415 Eine Holzfälleraxt, schartig und kalt. Bram wird sie zurückwollen.
+416 Brams alter Bogen. Drück F, um einen Pfeil in Blickrichtung abzuschießen.
+417 Mit grauen Federn befiedert. Verfehlte Pfeile kann man oft wieder aufheben.
+418 Füll sie an einem Schrein; damit nährst du deine Laterne überall, einmal je Füllung.
+419 Die eiserne Zunge der Kapellenglocke. Sie summt noch leise.
+420 Eine wasserfleckige Seite in zittriger Schrift. Der Pilger hat drei verloren.
+421 Seine Nadel zeigt auf das, was du suchst. Sieh in die untere Leiste.
+422 Eine silberne Haarnadel mit einem winzigen geritzten Auge, wie das des Medaillons.
+423 Ein kleines Messingfernrohr. Maren ließ es auf dem alten Wachturm liegen.
+424 Bleiches Glas von der Insel. Deine Laterne fasst jetzt mehr Öl.
+425 Ein Ersatzdocht und ein Zettel: Danke, dass du im Dunkeln spielst.
+426 Ein Geschenk von Ruß. Du wirst geliebt.
+427 Eine kleine Holzente. Sie quietscht. Im Schwarzen Weiher gibt es nichts Furchterregenderes.
+428 Ein Zahn aus einem Schrein, der kein Schrein war. Denk nicht darüber nach.
+429 Rohes Fleisch. Besser an einem Lagerfeuer gebraten. Essen mit G.
+430 Gebratenes Fleisch. Sehr sättigend. Essen mit G.
+431 Eine Handvoll Beeren. Ein wenig Nahrung. Essen mit G.
+432 Ein schlichter brauner Pilz. Unbedenklich, und ein wenig sättigend.
+433 Ein bleicher Pilz. Irgendetwas an ihm sagt dir, dass man ihn nicht essen sollte.
+434 Ein frischer Fisch. Besser an einem Lagerfeuer gebraten.
+435 Ein gebratener Fisch. Sättigend. Essen mit G.
+436 Ausgelassenes Fett. Damit nährst du deine Laterne ein wenig.
+437 Stell dich ans Wasser und drück E in seine Richtung. Wenn es beißt, drück noch einmal E.
+438 Feuerstein und trockenes Moos. Drück B, um vor dir ein Lagerfeuer zu machen.
+439 Eine Feder. Aus zweien in deinem Gepäck fiederst du drei Pfeile.
+440 Ein warmer Stein vom ersten Morgen. Der Tempel will fünf.
+441 Ein Wolfszahn. Eine Trophäe, sonst nichts.
+442 Ein Zettel: Wenn du das liest, gibt es noch ein Tal. Es gibt immer noch eins.
+443 Eine schwarze Perle, die die Mutter des Weihers fallen ließ. Sie ist immer nass, selbst in der trockensten Hitze.
+444 Drei Schluck Wasser. Er füllt sich von selbst, wann immer du an frischem Wasser trinkst. Trinken mit T.
+445 Ein grauäugiger Fisch aus einem sterbenden See. Ihn zu essen ist keine gute Idee, zu verhungern aber auch nicht.
+446 Das Messer von Wrens Mutter. Sehr schnell; Silber beißt die ruhelosen Toten. Schwach gegen Schatten.
+447 Charons altes Ruder. Langsam, fegt drei Felder auf einmal, stößt Feinde weit zurück. Schwach gegen Schatten.
+448 bloße Hände
+449 FAUST
+450 EISEN
+451 SILBER
+452 RUDER
+453 STERN
+454 Älteste Maren
+455 Schwester Ilse
+456 Tobin, der Totengräber
+457 Wren
+458 Der Graue Hirsch
+459 Ein verirrter Pilger
+460 Hester, die Kräuterfrau
+461 Garrick, der Schmied
+462 Bram, der Holzfäller
+463 Charon, der Fährmann
+464 Ruß
+465 Die Vogelscheuche
+466 Ein bleiches Kitz
+467 Der letzte Schemen
+468 Das silberne Medaillon
+469 Der lange Umweg
+470 Jeder Name
+471 Sechs Nachtkappen
+472 Eisen vom Himmel
+473 Der Geweihmann
+474 Der Lohn des Fährmanns
+475 Die Seiten des Pilgers
+476 Die ertrunkene Glocke
+477 Die Perle des Weihers
+478 Das Grab deines Spielstands
+479 Die Stimme im Brunnen
+480 Ruß' Geschenk
+481 Die Vogelscheuche, die sieht
+482 Der Raum hinter der rissigen Wand
+483 Die Mondlaterne
+484 Die Ente des Schwarzen Weihers
+485 Der Stein, der die Zeit kennt
+486 Yshs Tagebuch
+487 Der Schrein mit Zähnen
+488 Das Ende der Welt
+489 Die Motten verneigen sich
+490 Die Sonne blinzelte
+491 Der letzte Schemen
+492 Das bleiche Kitz
+493 Eine Nachricht aus einem anderen Tal
+494 Der letzte Fisch
+495 Die Perle der Tochter
+496 Die Glocke von Niedertal
+497 Die Gemeinde der Lichter
+498 Die Steine, die sich an die Sonne erinnern
+499 Sprich mit der Ältesten Maren am Dorfbrunnen.
+500 Bitte Schwester Ilse in der Kapelle, nördlich des Brunnens, um Schreinöl.
+501 Geh nach Osten in den Dämmerwald. Such den Grauen Hirsch auf seiner nördlichen Lichtung.
+502 das Hügelgrab unter dem Friedhof
+503 das Kirchenschiff unter dem Schwarzen Weiher
+504 die Sternfallmine im Norden
+505 Flammensplitter {}/3. Heb auf, was die Wächter fallen ließen.
+506 Flammensplitter {}/3. Such {}.
+507 Trag die drei Flammensplitter nach Osten, zum Tor des Hohlen Turms.
+508 Steig tiefer in den Hohlen Turm. Finde Ysh.
+509 Entzünde die vier Feuerschalen. Triff Ysh, solange sein Auge offen ist.
+510 Der Morgen gehört dir. Fünf Sonnensteine warten auf den Tempel. Trink, solange es Wasser gibt.
+511 Die Seen sind fort. Steig in die Urquelle hinab, wo das letzte Wasser versickerte. Finde Nhal.
+512 Zerbrich die vier Urnen, die die Flüsse halten. Triff Nhal, wenn es zum Atmen auftaucht.
+513 Das Wasser ist heimgekehrt.
+514 Die Laterne erlischt.
+515 Erledigt.
+516 Finde das silberne Medaillon, das Wrens Mutter im Dämmerwald verlor.
+517 Wren hofft auf irgendein anderes Zeichen ihrer Mutter. Eine silberne Haarnadel?
+518 Finde Tobins Totenbuch irgendwo im Hügelgrab.
+519 Bring Hester sechs leuchtende Nachtkappen vom Waldboden ({}/6).
+520 Bau für Garrick Sterneisen in der Sternfallmine ab ({}/3).
+521 Hol Brams Axt vom Geweihmann zurück, südlich der Straße.
+522 Bring Charon am Schwarzen Weiher sechs Grabmünzen ({}/6).
+523 Finde die drei verlorenen Tagebuchseiten des Pilgers ({}/3).
+524 Bring den Klöppel der Kapellenglocke aus dem Versunkenen Kirchenschiff herauf.
+525 Finde Marens Sternglas auf dem alten Wachturm, südöstlich des Waldes.
+526 Alles, was der Weiher nimmt, wird auf der Flüsterinsel angespült, sagt Charon. Finde dort die schwarze Perle der Mutter.
+527 UMBRA VALE
+528 Im Umbratal ist die Sonne seit neunhundert Nächten nicht aufgegangen. Die Dorfleute haben bei dreihundert aufgehört zu zählen.
+529 Weit im Osten, unter der Hohlen Nadel, dreht sich etwas Altes im Schlaf. Sein Name ist Ysh. Jedes Mal, wenn es sich regt, brennt jede Flamme im Tal ein wenig niedriger.
+530 Du trägst die letzte Laterne, die noch bernsteinfarben brennt. Sie stirbt, wie hier alles stirbt. Die Älteste Maren wartet am Brunnen auf dich.
+531 Schwierigkeit: {}. Es gibt kein Speichern, und der Tod ist endgültig. Holt dich das Dunkel, vergisst dich das Tal, und du beginnst von vorn.
+532 WASD oder Pfeile zum Gehen. Geh in Leute, um zu reden, in Schreine, um zu beten, in Feinde, um zuzuschlagen. Leertaste: ausweichen. L: Laterne öffnen. I: Gepäck, J: Tagebuch, M: Karte, ?: Hilfe.
+533 Die Älteste Maren wartet am Brunnen.
+534 YSH, DER ERWACHENDE GOTT
+535 Die Kammer ist warm und feucht wie das Innere eines Mundes. Etwas Gewaltiges liegt zusammengerollt in der Grube, und die Wände atmen mit ihm.
+536 Vier tote Feuerschalen umringen die Grube. Deine Laterne zittert ihnen entgegen, als wüsste sie, wofür sie sind.
+537 ...kleines... Licht... du bist... ein Traum, den ich träume... halt still... damit ich erwachen kann...
+538 Entzünde die vier Feuerschalen mit deiner Laterne. Schlag zu, wenn sich sein Auge öffnet.
+539 DER MORGEN
+540 Du erwachst in taunassem Gras. Über dir hat der Himmel die Farbe eines angehaltenen Atems, und dann, langsam, die des Morgens.
+541 Das Tal ist nicht das Tal, das du kanntest. Die Wege sind gewandert. Die Hügel sind gewandert. Es wird jedes Mal anders sein, wenn du wegschaust.
+542 Am Waldrand stehen Rehe. Vögel. Von irgendwoher riecht es nach Rauch. Deine Laterne brennt noch, aus Gewohnheit.
+543 Irgendwo in diesem Land warten fünf Sonnensteine und ein Tempel, der sich an den ersten Morgen erinnert. Oder du lebst einfach hier. Niemand zählt Punkte. (Außer dem Tagebuch.)
+544 Essen (G), jagen (F mit dem Bogen), fischen (E am Wasser), Feuer machen (B). Die Nächte gehören noch dem Dunkel. Welt-Saat {}.
+545 ZWEITER TEIL: DER DURST
+546 Der Boden bebt. Draußen im letzten See beginnt das Wasser sich zu drehen, erst langsam, dann schneller, und versickert in einem Loch, das gestern noch nicht da war.
+547 Aus jedem trockenen Flussbett zugleich kommt eine Stimme wie Wasser über Stein: DAS LICHT IST ZURÜCK. ES IST SO WARM. ICH BIN SO DURSTIG.
+548 MEIN. DIE FLÜSSE SIND MEIN. DER REGEN IST MEIN. ICH HABE SIE BEWAHRT, WÄHREND YSH DAS DUNKEL TRÄUMTE, UND DU HAST MICH MIT DEINER KLEINEN SONNE GEWECKT.
+549 Wo der letzte See war, klafft eine Quelle im rissigen Schlamm und atmet kalte Luft. Nhal ist dort unten, mit allem Wasser der Welt.
+550 Finde die Quelle, in die der letzte See versickerte.
+551 NHAL, DAS DAS WASSER HÜTET
+552 Die Kammer ist kalt, und es tropft. Im letzten Teich der Welt liegt etwas Gewaltiges, Bleiches, um sich selbst gerollt wie ein schlafender Aal.
+553 Vier große Urnen stehen um den Teich und schwitzen. In ihnen hörst du Flüsse.
+554 ...ein Dieb... mit einer kleinen Sonne... du hast mir das Dunkel genommen... du hast mir meine Tochter genommen... und jetzt kommst du um mein Wasser...
+555 Zerbrich die vier Urnen. Ohne seine Flüsse muss Nhal zum Atmen auftauchen.
+556 Nhal liegt keuchend im Schlamm seines eigenen Teichs, wie die Fische in den trockenen Seen oben. Um dich rauschen die befreiten Flüsse die Wände hinauf, dem Licht entgegen.
+557 ...bitte... es ist so trocken dort oben... die Sonne nimmt alles... ich wollte es nur behüten...
+558 Du hast ihm nichts zu geben. Nichts, was es nehmen würde. Es gibt nur die Klinge, und die Flüsse, die heim wollen.
+559 NHAL
+560 Die schwarze Perle in deinem Gepäck ist warm und nass. Sie gehörte der Mutter des Weihers. Nhals Tochter.
+561 ZUSCHLAGEN
+562 DIE PERLE ZURÜCKGEBEN
+563 Die Laterne hat also dich gewählt. Sie nimmt immer die, die nicht schlafen können.
+564 Hör mir zu. Die Nadel im Osten ist kein Turm. Sie ist ein Deckel. Ysh liegt darunter, und Ysh erwacht.
+565 Wenn sich sein Auge öffnet, trinkt es das Licht. Nicht nur unseres. Alles. Zuerst gingen die Sterne. Erinnerst du dich an Sterne? Nein. Du warst zu jung.
+566 Geh zu Schwester Ilse in die Kapelle, nördlich von hier. Sie hütet das letzte Schreinöl. Dann geh nach Osten durch den Dämmerwald und such den Grauen Hirsch. Er weiß noch, wie die Nadel verschlossen wurde.
+567 Die Kapelle liegt im Norden, der Wald im Osten. Lass die Flamme nicht ausgehen. Noch nicht.
+568 Drei Splitter. Natürlich sind es drei. Alles Alte kommt zu dritt, wie das Klopfen an einer Tür in der Nacht.
+569 Das Hügelgrab liegt unter dem Friedhof. Tobin hat den Schlüssel, und die Toten haben den Rest.
+570 Noch etwas. Als ich jung war, habe ich vom alten Wachturm aus die Sterne beobachtet, im Südosten, hinter dem Wald. Mein Sternglas habe ich dort oben gelassen.
+571 Wenn du es findest, bring es mir. Es weiß noch, wo die Dinge sind.
+572 Du hast es gefunden. Sieh hindurch. Nein, nicht mich an. Ins Dunkel.
+573 Da. Siehst du die kleinen Lichter? Orte, an die sich die Sterne erinnern. Ich trage sie dir in die Karte ein. Drück M.
+574 Drei Splitter: das Hügelgrab, der Schwarze Weiher, die Sternfallmine. Du hast {} gefunden. Eil dich, aber renn nicht. Wer rennt, stolpert.
+575 Du trägst alle drei. Ich spüre ihre Wärme bis hierher. Oder ich erinnere mich an Wärme. Das ist schwer zu unterscheiden, inzwischen.
+576 Sieh nicht zu uns zurück. Wir sind nur Schatten, die es noch nicht bemerkt haben.
+577 Der Schrein brennt noch, vorerst. Bete an ihm, wenn deine Laterne hungert. Dann sprich mit Maren am Brunnen.
+578 Maren schickt dich. Natürlich. Sie hat auf jemanden gewartet, der töricht genug ist.
+579 Hier. {} Schreinöl. Die Wegschreine im Dämmerwald sind kalt geworden. Gieß Öl über einen kalten Stein, und er erinnert sich, was er war.
+580 Eine Flasche
+581 {} Flaschen
+582 Bete an einem brennenden Schrein, und deine Laterne wird trinken. Nichts anderes nährt sie mehr. Nichts anderes brennt wahr.
+583 Unsere Glocke hat seit neun Jahren nicht geläutet. Die Ertrunkenen haben ihren Klöppel hinabgenommen, in das Kirchenschiff unter der Versunkenen Kapelle. Dort läuten sie sie, unter Wasser. In stillen Nächten kann man es hören.
+584 Wenn du den Klöppel findest, bring ihn mir. Eine geläutete Glocke erinnert sich an jede Flamme, die sie je gerufen hat. Jeder kalte Schrein im Tal wird sie hören.
+585 Du hast ihn gefunden. Nass und kalt, und er singt noch ein wenig.
+586 Tritt zurück.
+587 Die Glocke schlägt einmal, sehr tief. Fern im Wald und in den Hügeln antworten bleiche Feuer.
+588 Und noch etwas antwortet, von sehr tief unten. Kein Schrein. Etwas Nasses, das sich im Schlaf umdreht. Hast du es auch gehört?
+589 Der Klöppel ist irgendwo im Versunkenen Kirchenschiff, unter der Kapelle auf der Insel. Lausch nach dem Läuten.
+590 Seit die Glocke geläutet hat, träume ich jede Nacht von Wasser. Tiefem Wasser, das ganz still hält und wartet, dass jemand die Sonne zurückbringt. Ich mag diese Träume nicht.
+591 Noch jemand, der nach Osten geht? Ich grabe die Löcher inzwischen im Voraus. Spart allen Zeit.
+592 Sieh mich nicht so an. Hier. Grabeisen. Der alte Corrin hat es aus Sargnägeln geschlagen. Schemen mögen den Geschmack nicht.
+593 Maren hat dir also vom Hügelgrab erzählt. Hier. Der Schlüssel ist kalt, weil er zwanzig Jahre in meiner Tasche war und ich ein kalter Mann bin.
+594 Der Grabkönig ist dort unten. Er war einmal ein guter König. Das macht es schlimmer.
+595 Und wenn du dort unten ein braunes Buch siehst, in meiner Handschrift, dann ist es meins. Ich schreibe jeden auf, den ich begrabe. Ich habe es auf der Flucht verloren.
+596 Mein Totenbuch. Jeder Name ist noch da. Gut. Jemand sollte sich an sie erinnern.
+597 Nimm meine alte Schaufel. Das Tal ist voll von Dingen, die Leute vergraben und vergessen haben. Wo die Erde locker ist, grab.
+598 Die Schemen im Wald sind nicht grausam. Sie sind hungrig. Dein Licht ist die letzte Mahlzeit, die das Tal noch hat.
+599 Halt es hell, und sie halten Abstand. Wird die Flamme schwach, werden sie kühn. Merk dir das.
+600 Eine Haarnadel. Ihre. Mit dem kleinen Auge darauf.
+601 Dann ist sie in die Erde hinabgestiegen, dorthin, wo die Sterne fielen. Sie hat immer den langen Umweg genommen.
+602 Nimm das. Es war auch ihres. Ein Silbermesser. Sie sagte, Silber erinnert sich an das, was tote Dinge vergessen.
+603 Ich halte eine Kerze im Fenster. Sie trug auch eine silberne Haarnadel, weißt du. Wenn du sie je siehst, würde ich gern wissen, wo.
+604 Ich halte eine Kerze im Fenster. Für wenn sie zurückkommt.
+605 Das ist ihres. Das ist ihr Medaillon.
+606 Dann ist sie noch da drin und sucht. Sie kommt heim, wenn das Licht zurückkommt. Oder?
+607 Nimm das. Sie hat es gemacht. Es ist ein Mottenamulett. Motten haben nie Angst vor einer Laterne.
+608 Silber, mit einem kleinen Auge vorne drauf. Sie sagte, es bringt Glück. Sie ging nach Norden, glaube ich. Hinter die alte Straße.
+609 Meine Mutter ist in den Dämmerwald gegangen, um die Sterne zu suchen. Sie sagte, sie sind dort hineingefallen, zwischen die Bäume.
+610 Sie trug ein silbernes Medaillon. Wenn du es findest, bringst du es zurück? Damit sie den Weg nach Hause weiß?
+611 Kleines Licht. Der Wald beobachtet dich, seit du die alte Straße verlassen hast.
+612 Ich war hier, als die Nadel errichtet wurde. Wir bauten sie nicht, um Ysh zu ehren. Wir bauten sie, um sein Auge geschlossen zu halten.
+613 Ysh ist nicht das einzige Alte unter dem Tal. Es gibt ein anderes, älter und kälter, das das Wasser hütet. Sie schlafen abwechselnd, die beiden. Wacht das eine, träumt das andere.
+614 Der Deckel hat einen Riss. Das Siegel gehorcht nur Feuer, das vom Himmel fiel, und drei solcher Feuer fielen in der Nacht, als die Sterne erloschen.
+615 Eines liegt im Hügelgrab unter deinem Dorf, gehalten von einem König, der nicht sterben wollte. Eines sank in den Schwarzen Weiher, unter die ertrunkene Kapelle. Eines schlug in die nördlichen Hügel, und Männer gruben ihm nach, bis die Mine sie verschluckte.
+616 Bring alle drei zum Tor der Nadel. Dann steig hinab, wo Ysh träumt. Was du dort tun wirst, kann ich nicht sehen. Mein Blick endet an jener Tür.
+617 Drei Feuer. Du trägst {}. Der Wald ist geduldig, kleines Licht. Ysh ist es nicht.
+618 Es brennt kalt, nicht wahr? Alles wahre Feuer tut das, am Ende.
+619 Geh nicht hinein. Geh nicht hinein. Ich bin hineingegangen.
+620 Die Treppen führen hinab, aber die Räume führen hinauf. Die Wände denken. Du kannst sie hören, wenn du den Atem anhältst.
+621 Es ist nicht zornig. Das ist das Schlimmste. Es erwacht nur, so wie du erwachst. Es weiß nicht, dass wir hier sind.
+622 Der Wind hat mir mein Tagebuch genommen. Drei Seiten. Wenn du sie findest, bring sie zurück. Ich möchte mich erinnern, was ich geschrieben habe, bevor ich vergesse, was ich gesehen habe.
+623 Meine Seiten. Ja. Ja. Das ist meine Schrift. Ich war mutiger, als ich das schrieb.
+624 Nimm den Kompass. Er zeigt auf das, was du suchst. Auf das, was ich suchte, hat er nie gezeigt. Nicht ein einziges Mal.
+625 Drei Seiten. Du hast {}. Der Wind trug sie nach Osten, und hinab, und ins Dunkel.
+626 Ysh träumt das Tal. Wenn es erwacht, endet der Traum. Verstehst du? Verstehst du?
+627 Pass auf die Gläser auf. Manche davon leben noch.
+628 Du siehst aus wie jemand, der gleich in den Dämmerwald geht. Dann mach dich nützlich. Die leuchtenden Nachtkappen, die dort wachsen: bring mir sechs.
+629 Geh einfach über sie, sie lösen sich leicht. Sie wollen gepflückt werden. Das sollte dich mehr beunruhigen, als es das tut.
+630 Sechs. Wunderbar. Halt still.
+631 So. Ein Trank aus Nachtkappe und Bosheit. Dein Herz schlägt jetzt ein wenig kräftiger, und deine Bitterwurz wirkt stärker.
+632 Nachtkappen: {} von sechs. Sie wachsen auf dem Waldboden und leuchten, als wüssten sie etwas.
+633 Wenn dir im Wald irgendetwas einen Pilz anbietet: ablehnen. Außer, es bin ich.
+634 Meine Großmutter sagte, das Tal hatte sieben Flüsse. Sieben! Jetzt haben wir einen Weiher und viel Schlamm. Flüsse gehen nicht einfach fort, Kindchen. Etwas hat sie heimgerufen.
+635 Die Esse ist seit Jahren kalt. Nichts im Tal brennt mehr heiß genug.
+636 Aber in der Sternfallmine liegt Eisen, das vom Himmel fiel. Sterneisen. Es braucht keine Hitze, nur Geduld.
+637 Nimm diese Spitzhacke. Bring mir drei Brocken, und ich schmiede dir eine Klinge, an die sich das Dunkel erinnern wird.
+638 Sterneisen. Sieh es dir an, wie es dein Licht trinkt.
+639 Gib mir einen Moment und einen kalten Amboss. So. Sie wird nie warm sein, aber auch nie stumpf.
+640 Jeder Schlag, den sie landet, blitzt wie eine fallende Sternschnuppe. Was sie trifft, vergisst, was es gerade tat. Dafür nippt sie an deiner Laterne, wohlgemerkt.
+641 Sterneisen: {} von drei. Die Adern glitzern in den Minenwänden. Geh mit der Spitzhacke hinein.
+642 Benutz sie gut. Oder wenigstens oft.
+643 Bleib weg von der Tür. Oh. Du bist echt. Verzeihung. Der Wald spielt einem Streiche.
+644 Etwas hat meine Axt genommen. Groß, mit einem Geweih, das dort wächst, wo sein Gesicht sein sollte. Es streift durch den tiefen Wald südlich der Straße.
+645 Bring mir meine Axt zurück, und du kriegst meinen alten Bogen. Seit ich das Gesicht von dem Ding gesehen habe, ziele ich nicht mehr gerade.
+646 Meine Axt! Und du bist noch an einem Stück. Größtenteils.
+647 Hier, der Bogen, und die Pfeile, die ich noch habe. Drück F, um einen Pfeil in Blickrichtung abzuschießen.
+648 Und diese Flasche. Füll sie an einem Schrein, und sie nährt deine Laterne einmal, wo immer du bist. Benutz sie aus dem Gepäck.
+649 Südlich der Straße. Geweih. Kein Gesicht. Du kannst es nicht verfehlen, auch wenn ich wünschte, du könntest.
+650 Wenn das hier vorbei ist, fälle ich jeden Baum in diesem Wald. Angefangen mit denen, die zusehen.
+651 Die Mutter des Weihers ist also tot. Ich habe es in den Rudern gespürt, quer über das ganze Wasser.
+652 Sie hütete eine schwarze Perle, immer nass, wie eine Träne, die nie trocknet. Als sie sank, wird die Perle nicht bei ihr geblieben sein.
+653 Alles, was der Weiher nimmt, wird früher oder später auf der Flüsterinsel angespült. Die Toten gehen dorthin, um still zu sein. Perlen auch.
+654 Wenn du sie findest, behalt sie. Halt sie nass. Eines Tages wird jemand danach fragen, und dann willst du sie haben.
+655 Die Überfahrt kostet sechs Grabmünzen, wohlgemerkt. Die alten, mit dem Auge auf beiden Seiten.
+656 Du hast schon bezahlt. Steig ein.
+657 Fähre ist geschlossen. Es sei denn, du kannst zahlen.
+658 Grabmünzen. Die alten, mit dem Auge auf beiden Seiten. Die Toten haben mich früher damit bezahlt. Sechs, und ich rudere dich irgendwohin, wo niemand hingeht.
+659 Übrigens, der Weiher steht jedes Jahr tiefer. Eine Fingerbreite. Nicht in den Boden. Nach unten. Etwas darunter trinkt, langsam und geduldig.
+660 Sechs. Zweimal gezählt. Setz dich in die Mitte. Lass die Hand nicht ins Wasser hängen.
+661 Und nimm das alte Ruder. Ich habe ein neues. Dieses hier hat mehr Tote ins Wasser zurückgestoßen, als du je treffen wirst.
+662 Münzen: {} von sechs. Schau, wo die Toten schauen: in der Erde, im Dunkel, in ihren eigenen Taschen.
+663 Schon wieder? Wer bezahlt hat, hat bezahlt. Steig ein.
+664 Charon wartet im Boot, das Ruder über den Knien. „Genug gesehen?“
+665 Ruß legt dir etwas vor die Füße und sieht dich sehr zufrieden an. Eine tote Maus. Es ist das Netteste, was seit Jahren jemand für dich getan hat.
+666 Mrrp.
+667 Ruß lehnt sich an deine Stiefel. Die Laterne macht ihre Augen zu zwei kleinen Monden.
+668 Ruß ignoriert dich mit großer Würde.
+669 Endlich. Jemand, der im Dunkeln sehen kann.
+670 Mach dir keine Sorgen, dass das Licht ausgeht. Mach dir Sorgen um das, was es draußen gehalten hat.
+671 Es ist eine Vogelscheuche. Sie bewegt sich nicht. Sie sieht dich ganz bestimmt nicht an.
+672 Früher hatte ich Angst vor deinem Licht. Jetzt ist überall Licht, und nichts mehr, wovor man Angst haben müsste.
+673 Ich weiß nicht, was ich mit mir anfangen soll. Vielleicht lerne ich, Morgen zu mögen. Glaubst du, Schemen können lernen?
+674 Ein junges Reh aus Asche und Neuschnee, das mit der Herde grast. Es hat keine Angst vor dir.
+675 Irgendwo, sehr weit fort, ist ein alter grauer Hirsch stolz auf euch beide.
+676 Das bleiche Kitz trinkt aus einer Pfütze neben dem alten Brunnen, dem Rest eines ganzen Sees. Es sieht zu dir auf, als wüsstest du, wohin das Wasser gegangen ist.
+677 Du weißt es nicht. Es wendet sich wieder der Pfütze zu und trinkt langsam, damit sie reicht.
+678 Das Kitz steht wieder auf den Beinen, mager, aber sicher. Es hält sich an das letzte grüne Gras und bewacht den Teich wie ein Posten.
+679 Das bleiche Kitz liegt im Gras am letzten Teich. Es ist zu schwach zum Stehen, und das Wasser ist ein paar Schritte entfernt, was dasselbe ist wie eine Meile.
+680 Es sieht dich an. Es bittet um nichts. Rehe wissen nicht, wie man bittet.
+681 GIB IHM WASSER AUS DEINEM SCHLAUCH
+682 LASS ES LIEGEN
+683 Du lässt es im Gras liegen. Es sieht dir nicht nach.
+684 Dein Wasserschlauch ist leer. Der Teich ist gleich dort. Du könntest ihn füllen.
+685 Das Kitz wartet oben an den alten Stufen und blickt hinab ins Dunkel, wohin das Wasser ging. Es wird dir nicht folgen. Aber es wird hier sein.
+686 NIEDERTAL. ERBAUT IM DRITTEN SOMMER OHNE REGEN, AUF GUTER SCHWARZER ERDE, WO DER SEE GEWESEN WAR.
+687 Das Kirchenbuch von Niedertal. Das Wasser ist durch jede Seite gegangen und hat sie steif zurückgelassen, aber die Tinte hat gehalten.
+688 Dritter Sommer ohne Regen. Wir haben im Tal gebaut, wo der See gewesen war. Die Erde ist schwarz und gut. Die alte Wenna sagt, das Wasser sei nicht fort, nur verwahrt, und die es verwahrt, werde es zurückwollen. Wir lachten. Uns war warm.
+689 Neuntes Jahr. Die Sonne hat sich heute geschlossen. Nicht hinter einer Wolke: sie schloss sich, langsam, wie ein Auge. Wenna ging hinab zum trockenen Brunnen, lauschte und kam lächelnd zurück. Sie sagte: jetzt schläft SIE.
+690 Dieselbe Nacht. Wir hören die Flüsse heimkommen.
+691 Der Rest der Seite ist leer, bis auf eine braune Linie quer hindurch, wo das Wasser stand.
+692 HIER RUHT WENNA, DIE RECHT HATTE.
+693 TOMAS COOPER. ER GRUB DEN BRUNNEN. ER HIELT NIE EINEN TROPFEN.
+694 UNSER KLEINES, GEBOREN IN DER SONNE.
+695 ABEL UND MARTA. SIE WOLLTEN DAS HAUS NICHT VERLASSEN.
+696 Fischgräten liegen in einer Spirale um den alten Brunnen, jede einzelne zeigt nach unten. Tief unten, sehr tief, atmet etwas aus.
+697 Du gehst nach Niedertal hinein. Die Straßen sind Schlick, die Türöffnungen voller Schlamm und kleiner Knochen. Hier hat jemand gelebt. Jemand hat diese Stufen gefegt.
+698 Du läutest die Glocke von Niedertal. Es ist das Lauteste, was hier seit zweihundert Jahren geschehen ist.
+699 Weit fort erschauert der Rest des Wassers, als hätte etwas darunter den Kopf gewandt.
+700 Draußen auf dem See, unter dem Wasser, schlägt eine Glocke einmal.
+701 Ein Tagebuch auf einem Hackklotz, mit einem Stein beschwert. Auf dem Deckel: EDRIK, HOLZFÄLLER. BRAMS BRUDER, FALLS DU BRAM KENNST.
+702 Neunhundert Nächte habe ich Holz nach Gefühl gehackt. Bram schrieb aus dem Dämmerwald, die letzte Laterne sei nach Osten gegangen und der Geweihmann sei tot. Er klang glücklich. Bram klingt nie glücklich.
+703 Heute Morgen ging die Sonne auf. Ich saß auf diesem Klotz und sah ihr zu, bis mir die Augen tränten. Dann habe ich trotzdem Holz gehackt. Ein Mann sollte Feuerholz haben, Sonne hin oder her.
+704 Das Brunnenwasser schmeckte bei Sonnenaufgang nach Eisen. Dann süß. Dann gab es einen Moment lang gar keins, als hielte das ganze Tal den Atem an. Dann kam es zurück. Ich habe es niemandem erzählt. Wem auch?
+705 Nach Osten, das Meer sehen. Die Pfeile sind für den, der sie braucht. Lass die Axt hier. Sie war unseres Vaters.
+706 Auf dem Lesepult liegt ein Gesangbuch aufgeschlagen. Jedes Lied darin handelt vom Dunkel: wie man darin wartet, wie man darin singt, wie man darin schläft. Die letzte Seite ist leer, als hätte jemand ein Lied für den Morgen schreiben wollen und nie gewusst, wie man anfängt.
+707 Am Rand, mit Bleistift, ganz klein: SIE KOMMEN NOCH IMMER, NACH EINBRUCH DER DUNKELHEIT. SEID GUT ZU IHNEN.
+708 Kleine Lichter sitzen in den Bänken, jedes so groß wie eine Kerzenflamme. Als du ans Lesepult trittst, wenden sie sich dir zu, alle zugleich, so wie eine Gemeinde sich umwendet, wenn die Tür aufgeht.
+709 Sie warten auf das Lied. Du kennst keine Lieder. Stattdessen hebst du deine Laterne, so hoch es geht.
+710 Die Lichter verneigen sich, eines nach dem anderen, und erlöschen, wie Leute, die nach einem sehr langen Gottesdienst leise hinausgehen.
+711 Die kleinen Lichter sitzen in den Bänken, geduldig wie immer. Eines rückt ein Stück, um dir Platz zu machen.
+712 DER RING ERINNERT SICH AN DEN ERSTEN MORGEN. STEH IN IHM, WENN DER NÄCHSTE KOMMT.
+713 Das erste Licht fällt durch den Ring und landet auf der gemeißelten Sonne zu deinen Füßen. Einen Augenblick lang erinnern sich die Steine daran, warm zu sein, und du dich auch.
+714 Ihre langen Schatten schwingen über das Gras und zeigen alle in dieselbe Richtung. Du folgst ihnen mit den Augen zu einem See, den du kennst, und vor deinem inneren Auge siehst du darunter: Wasser, sehr tief, und etwas, das am Grund zusammengerollt liegt und zählt.
+715 Dann ist es nur Morgen.
+716 Eine gemeißelte Sonne, fast glattgeschliffen. Die Steine um sie herum blicken alle nach Osten und warten auf das erste Licht.
+717 IN DIE LETZTE STUFE GEMEISSELT: NEUNHUNDERT NÄCHTE HABE ICH NACH DER SONNE AUSGESCHAUT. SIE KAM, WÄHREND ICH SCHLIEF. WER DU AUCH BIST: ES WAR ES TROTZDEM WERT. JETZT ZÄHL FÜR MICH DIE FLÜSSE. ZÄHL SIE, SOLANGE DU KANNST.
+718 Von hier oben sieht das Land aus, als könnte es ewig halten. Du zählst die Flüsse. Es dauert nicht lange.
+719 Von hier oben siehst du die Seen schrumpfen wie Pfützen auf einer heißen Straße. Du zählst die Flüsse noch einmal. Es dauert noch kürzer.
+720 Ein Tisch, tief im Fels, wohin niemand einen hätte tragen sollen. Er ist für zwei gedeckt: zwei Teller, zwei Becher und eine Laterne wie deine, kalt.
+721 Ein Stuhl blickt in die Richtung, aus der du gekommen bist. Der andere blickt zur Wand.
+722 Der Staub liegt dick auf allem, außer auf dem zweiten Teller. Jemand hat ihn sauber gewischt, und das ist nicht lange her.
+723 Der zweite Teller ist noch immer sauber. Du rührst ihn nicht an, und du setzt dich nicht.
+724 ALTE STUFEN FÜHREN HIER HINAB IN DEN SEE UND WEITER, UNTER DAS WASSER, WEITER, ALS DAS LICHT REICHT. WER SIE BAUTE, WOLLTE WIEDER HERAUFKOMMEN.
+725 Um diesen letzten Teich ist das Gras noch grün. Jedes Tier, das es auf der Welt noch gibt, scheint hier zu sein, und keines flieht vor dir.
+726 Das bleiche Kitz liegt am letzten Teich, ganz still. Das Wasser war gleich dort. Es hat nicht gereicht.
+727 Niedertal versinkt wieder, leise, so wie schon einmal.
+728 Ein bleiches Reh läuft hinaus über das Grün, dem Regen nach.
+729 Am letzten Teich wächst neues Gras über etwas Kleines, Bleiches.
+730 HIER RUHT ODO FENN. ER HIELT DIE LAMPEN AM BRENNEN.
+731 MARA VELL. SIE GING NACH OSTEN.
+732 Der Stein ist leer. Das Gras um ihn ist nicht tot.
+733 Ein leeres Grab, frisch ausgehoben. Tobin ist gründlich.
+734 BREN UND SILA, DIE AUF DEN MORGEN WARTETEN.
+735 Kein Name. Nur ein gemeißeltes, geschlossenes Auge.
+736 ALDER CROW. ER ZÄHLTE DIE NÄCHTE, BIS ER ES NICHT MEHR KONNTE.
+737 Die Buchstaben wurden von innen ausgekratzt.
+738 HIER RUHT DEIN SPIELSTAND. ER HAT NIE EXISTIERT. RUHE SANFT, LATERNENTRÄGER.
+739 Ysh schließt sein Auge.
+740 Deine Laterne neigt sich ihm zu, so wie sich eine Motte einem Fenster zuneigt.
+741 Die Flamme erlischt.
+742 Lange Zeit ist da überhaupt nichts.
+743 Dann, hoch über dem Tal, öffnet sich ein bleicher Strich am Rand der Welt.
+744 Es könnte das Morgengrauen sein.
+745 Es könnte ein Auge sein.
+746 DER KÖNIG, DER NICHT STERBEN WOLLTE, WÜNSCHTE, MIT OFFENEN AUGEN BEGRABEN ZU WERDEN. WIR GEHORCHTEN. WIR HATTEN ANGST VOR IHM. WIR HABEN SIE NOCH.
+747 WIR LÄUTETEN DIE GLOCKE, BIS DAS WASSER KAM. ES FIEL NICHT ALS REGEN. ES STIEG VON UNTEN AUF, UND ES SUCHTE ETWAS. WIR LÄUTEN NOCH IMMER.
+748 TAG 40: DER STERN IST NOCH WARM. TAG 41: DER STERN LAUSCHT. TAG 42: WIR HABEN AUFGEHÖRT ZU GRABEN. ER NICHT.
+749 Ein Tagebuch, in einer Schrift, zu groß für die Seite. ERSTER TAG: ICH TRÄUMTE EIN KLEINES LICHT. ZWEITER TAG: DAS KLEINE LICHT IST LÄSTIG. DRITTER TAG: ES KOMMT NÄHER. ICH WACHE JETZT AUF.
+750 VON HIER AUS ZÄHLTEN WIR JEDE NACHT DIE STERNE. IN EINER NACHT WAREN ES NEUNHUNDERT. IN DER NÄCHSTEN KEINER.
+751 WIR BAUTEN DEN DECKEL AUS DEM STEIN DES HIMMELS. ER HÄLT, SOLANGE SICH JEMAND ERINNERT, WARUM.
+752 Jemand hat in den Boden geritzt: DANKE, DASS DU IM DUNKELN SPIELST. Daneben liegt ein Ersatzdocht.
+753 ...die Treppen führen hinab, aber die Räume führen hinauf. Ich habe die Stufen zweimal gezählt und zwei verschiedene Zahlen bekommen. Die Wände haben mir beim Zählen zugehört...
+754 ...die alten Lieder sagen, es gibt ZWEI Schläfer unter dem Tal. Einen für das Licht und einen für das Wasser. Der für das Licht ist ruhelos. Der andere wartet nur...
+755 ...wenn das Licht je zurückkommt, feiert nicht. Füllt jeden Krug, den ihr habt. Etwas dort unten wird durstig erwachen...
+756 VOR DER NADEL WAREN ES ZWEI. YSH, DAS DAS LICHT TRINKT. NHAL, DAS DAS WASSER HÜTET. WACHT DAS EINE, SCHLÄFT DAS ANDERE. BETET, DASS SIE NIE DIE PLÄTZE TAUSCHEN.
+757 DIE FLÜSSE SIND NICHT GEGANGEN. SIE WURDEN HEIMGERUFEN, EINER NACH DEM ANDEREN, UND IN KRÜGE GEGOSSEN.
+758 HIER WURDEN DIE ERTRUNKENEN ZU DEN DÜRSTENDEN. NICHTS IN DER URQUELLE HAT SEIT TAUSEND JAHREN GETRUNKEN.
+759 EIN STEIN, DER TAUSEND JAHRE UNTER WASSER LAG: DAS WASSER IST NICHT VERLOREN. ES WIRD VERWAHRT.
+760 UNTER DEM SEE EINGEMEISSELT, WO ES NIE JEMAND HÄTTE LESEN SOLLEN: WENN DIE SONNE WIEDERKEHRT, RUFT SIE IHRE FLÜSSE HEIM.
+761 DIE FISCHE WISSEN ES. DIE FISCHE WISSEN ES IMMER ZUERST.
+762 EIN SEE IST NUR EIN ANGEHALTENER ATEM. JEMAND HÄLT IHN AN.
+763 Der Fluss sieht heute Morgen niedriger aus. Wahrscheinlich nichts.
+764 Die Flüsse trocknen aus. Der Schlamm reißt, wo gestern noch Wasser lief.
+765 Ein See stirbt schneller als alle anderen. Aus ihm steht etwas Dunkles auf, wie Dächer. (M)
+766 Die Fische drängen sich in dem, was vom Wasser übrig ist. Jetzt sind sie leicht zu fangen.
+767 Das Gras hat die Farbe von Stroh angenommen. Es knistert unter deinen Stiefeln.
+768 Die Seen schrumpfen vom Ufer her. Die Vögel sind verstummt.
+769 Tote Fische liegen im Schlamm. Die Tiere sind mager, und die Wölfe warten nicht mehr auf die Nacht.
+770 Du hast den ganzen Tag kein Reh gesehen. Ihre Spuren führen alle in dieselbe Richtung, zum letzten Grün.
+771 Die Bäume werfen ihre Blätter ab. Im Sommer.
+772 Sogar das Meer weicht vom Ufer zurück, als zöge etwas daran.
+773 Es ist sehr still. Sogar die Fliegen haben aufgegeben.
+774 Irgendwo atmet ein See aus und atmet nicht wieder ein.
+775 Nhal zerbricht wie eine Welle an einem Felsen.
+776 Jeder Tropfen, den es je verwahrt hat, fällt auf einmal.
+777 Es regnet drei Tage lang. Niemand hat etwas dagegen.
+778 Die Flüsse finden ihre alten Betten, und dann neue.
+779 Die Fische kommen zurück. Dann die Reiher. Dann die Frösche, laut.
+780 In manchen Nächten liegen die Seen ganz still, als lauschten sie nach jemandem.
+781 Niemand antwortet. Das Wasser ist jetzt nur noch Wasser.
+782 Du hältst die schwarze Perle hin.
+783 Nhal nimmt sie, sanft, so wie man die Hand eines Kindes zurücknimmt.
+784 Dann lässt es die Flüsse los. Alle, alle auf einmal.
+785 Es sinkt zurück ins Dunkel unter den Seen, die Perle in sich geborgen, und schläft.
+786 Der Regen, der in dieser Nacht fällt, ist warm.
+787 Manche sagen, die Seen sind jetzt tiefer. Manche sagen, sie sind gütiger.
+788 Beides ist wahr. So sagen alte Dinge danke.
+789 DIE SONNE GING AM NEUNHUNDERTUNDERSTEN MORGEN AUF. NIEMAND JUBELTE. WIR HATTEN VERGESSEN, WIE.
+790 MANCHE SAGEN, DIE SONNE IST NEU. MANCHE SAGEN, SIE IST SEHR ALT UND HAT SICH ERST JETZT GEÖFFNET.
+791 DIE REHE KAMEN ZUERST ZURÜCK. DANN DIE VÖGEL. DANN, LANGSAM, DIE LEUTE, DIE AUFGEHÖRT HATTEN, SICH ZU FÜRCHTEN.
+792 HIER STAND DAS HAUS EINES LATERNENMACHERS. ER HAT JETZT KEINE ARBEIT. ER SAGT, ER WAR NIE GLÜCKLICHER.
+793 WENN DIE SONNE JE BLINZELT, SAG ES NIEMANDEM. LASS IHNEN DAS.
+794 WÖLFE FÜRCHTEN KEINE LATERNEN. WÖLFE FÜRCHTEN FEUER UND EIN LANGES GEDÄCHTNIS.
+795 FÜNF STEINE DES ERSTEN MORGENS WURDEN VERSTREUT, DAMIT NIEMAND DIE DÄMMERUNG ALLEIN BESITZEN KANN.
+796 DER TEMPEL WARTET AUF FÜNF SONNENSTEINE. ER HAT SCHON LÄNGER AUF WENIGER GEWARTET.
+797 DAS TAL IST JEDES MAL ANDERS, WENN DU WEGSCHAUST. DAS IST JETZT NORMAL. VERSUCH, NICHT ZU OFT WEGZUSCHAUEN.
+798 BEEREN, DIE LEUCHTEN, SIND KEINE BEEREN. PILZE, DIE BLEICH SIND, SIND KEIN ESSEN.
+799 DIE SCHEMEN, DIE BLIEBEN, KOMMEN NACHTS HERAUS. SIE SIND NICHT ZORNIG. SIE HABEN HEIMWEH.
+800 IRGENDWO HÄLT EIN KIND NOCH IMMER EINE KERZE IM FENSTER. ALTE GEWOHNHEITEN SIND EINE ART VON LIEBE.
+801 DIE FLÜSSE HIER SIND JUNG. SIE ERINNERN SICH, GENOMMEN WORDEN ZU SEIN, UND SIE WOLLEN NICHT DARÜBER REDEN.
+802 ALS DAS LICHT ZURÜCKKAM, DREHTE SICH ETWAS UNTER DEN SEEN IM SCHLAF UM.
+803 Du setzt die fünf Sonnensteine in den Altar. Einen Augenblick geschieht nichts. Dann steigt das Licht in den Steinen, und steigt weiter.
+804 Über dir schließt sich die Sonne, sehr langsam, wie ein Auge. Die Welt hält den Atem an.
+805 Und öffnet sich wieder. Wärmer. Gütiger. Als hätte sie etwas über dich entschieden.
+806 Es gibt nichts mehr, was du tun musst. Es gibt nur den Morgen, und was immer du aus ihm machst.
+807 UMBRA VALE braucht ein größeres Terminal.
+808 Mindestens 60 x 17 Zellen, 100 x 28 empfohlen (jetzt {} x {}).
+809 Vergrößere das Fenster, oder drück Q zum Beenden.
+810 Niedertal, das ertrunkene Dorf
+811 Edriks Lager
+812 Eine Kammer im Fels
+813 Die alten Stufen
+814 Die Rehwiese
+815 Das letzte Grün
+816 DÄMMERVIOLETT
+817 ASCHBLAU
+818 WEINROT
+819 GLUT
+820 INDIGO
+821 TIEFES PETROL
+822 PILGERBEIN
+823 Du hast Durst. Geh in frisches Wasser, um zu trinken.
+824 Deine Zunge klebt an den Zähnen. Du brauchst Wasser, bald.
+825 Deine Kehle ist Staub.
+826 Verdurstet, in einem Land, das einmal Flüsse hatte.
+827 Du hast Hunger. Essen mit G.
+828 Der Hunger nagt an dir. Such dir etwas zu essen.
+829 Dein Magen ist ein leeres Loch.
+830 Verhungert am Morgen der Welt.
+831 Tag {}.
+832 Die Sonne hat geblinzelt. Du bist dir fast sicher.
+833 Dürreschrein
+834 Etwas zerrt an der Schnur! Drück E!
+835 Er ist entwischt.
+836 Ein totes Reh liegt im trockenen Flussbett. Es hat das Wasser nicht erreicht.
+837 Knochen im Schlamm, blank abgenagt. Etwas war durstiger als das, was hier lag.
+838 Ein Fuchs liegt zusammengerollt in einer trockenen Mulde, als schliefe er. Er schläft nicht.
+839 Die Schemen schmelzen im Morgenlicht.
+840 256 Farben
+841 [A/D] wählen  [E] entscheiden
+842 [E] schließen
+843 [E] weiter
+844 DEIN GEPÄCK
+845 Kraft {}/{}   Laterne {}%
+846 Nahrung {}%   Wasser {}%
+847 Nichts als die Laterne.
+848 (voll)
+849 (leer)
+850 (in der Hand)
+851 [W/S] wählen   [E] benutzen   [I] schließen
+852 STEUERUNG
+853 WASD / Pfeile  Gehen. Geh in Dinge, um zu reden, beten, schlagen, trinken.
+854 E / Enter      Benutzen, was vor dir ist, am Wasser fischen, nächste Seite.
+855 I Gepäck  J Tagebuch  M Karte  H Bitterwurz  G essen  T trinken  B Feuer
+857 KAMPF
+858 In einen Feind gehen: zuschlagen. X wechselt die Waffe; jede hat ihr Wesen.
+859 Leertaste: zurückweichen (Umschalt+Pfeil: dorthin), kurz unberührbar.
+860 L öffnet die Laterne: Schemen brennen und fliehen, nahe Feinde erblinden.
+861 Leuchtender Boden heißt: dort kommt ein Schlag. Geh herunter. F: ein Pfeil.
+862 DIE LATERNE
+863 Ihr Brennstoff schwindet. Ein brennender Schrein füllt sie, wenn du betest.
+864 Je kleiner die Flamme, desto kühner das Dunkel. Kalte Schreine wollen Öl.
+865 ES GIBT KEIN SPEICHERN. Der Tod ist endgültig; das Tal vergisst dich.
+866 Nach Ysh: jagen, sammeln, fischen, kochen, trinken, solange es Wasser gibt.
+867 [E] oder [Esc] zurück
+868 TAGEBUCH
+869 NEBENAUFGABEN {}/{}
+870 Noch hat dich niemand um etwas gebeten. Sprich mit den Leuten.
+871 GEHEIMNISSE {}/{}
+872 Noch keine. Das Tal ist voll davon.
+873 {} h {} min
+874 {}   {}   zur Ruhe gebettet {}
+875 Tag {} ({})   erlegt {}   Fische {}
+876 [J] schließen
+877 bernstein: du
+878 türkis: was du suchst
+879 blau: Schreine
+880 weiß: Wege hinab
+881 braun: lockere Erde
+882 gold: Sonnensteine
+883 blau: tiefe Teiche
+884 blass: Orte
+885 [M] schließen
+886 DAS TAL NIMMT DICH
+887 DAS DUNKEL NIMMT DICH
+888 Es gibt kein Speichern. Das Tal vergisst dich.
+889 [ENTER] von vorn beginnen
+890 LATERNE
+891 KRAFT
+892 NAHRUNG
+893 WASSER
+894 TAG {} {}
+895 FLÜSSE {}%
+896 verborgen - achte auf den Boden
+897 sein Auge ist offen
+898 Auge zu - Schatten wandeln: {} [L]
+899 Auge zu - Feuerschalen {}/4
+900 Urnen {}/4 heil
+901 es ist aufgetaucht - schlag zu
+902 unter dem Wasser
+903 KOMPASS
+904 PERLE
+905 {} hier
+906 [G] essen [T] trinken [F] Bogen [B] Feuer [L] Licht [X] Waffe [?] Hilfe
+907 [Leertaste] ausweichen [L] Licht [X] Waffe [I] Gepäck [J] Tagebuch [M] Karte [?] Hilfe
+908 DIE STERBENDE LATERNE
+909 [ENTER] beginnen
+910 [?] Hilfe
+911 [Q] Ende
+912 A/D: Schwierigkeit.  W/S: Mantel.  L: Sprache.  Kein Speichern.
+913 MANTEL   <  {}  >
+914 [ENTER] in den Morgen hinausgehen        [Q] gehen
+915 ENDE        [ENTER] zurück zum Titel        [Q] gehen
+916 In den Stein geritzt, in deiner eigenen Handschrift: DU HAST ES GESCHAFFT. JETZT LEBE.
+917 MORGENROT
+918 MORGEN
+919 TAG
+920 DÄMMERUNG
+921 NACHT
+922 DAS HÜGELGRAB
+923 DAS VERSUNKENE KIRCHENSCHIFF
+924 DIE STERNFALLMINE
+925 DIE HOHLE NADEL
+926 DAS TAL DANACH
+927 DIE URQUELLE
+928 DORF UMBRA
+929 DÄMMERWALD
+930 STERNFALLHÜGEL
+931 DER SCHWARZE WEIHER
+932 DER BRAND
+933 DIE WINDHEIDE
+934 DAS FENN
+935 Dorf Umbra. Die Lampen hier sind vor Jahren erloschen.
+936 Dämmerwald. Die Schatten hier gehören zu nichts.
+937 Die Sternfallhügel. Die Felsen erinnern sich noch, heiß gewesen zu sein.
+938 Der Schwarze Weiher. Das Wasser spiegelt dein Licht nicht.
+939 Der Brand. Die Asche treibt hier nach oben, wenn du lange genug hinsiehst.
+940 Das Hügelgrab. Die Luft schmeckt nach alten Münzen und älterem Staub.
+941 Das Versunkene Kirchenschiff. Irgendwo darunter läutet eine Glocke unter Wasser.
+942 Die Sternfallmine. Die Wände glitzern, als sähen sie dich an.
+943 Die Hohle Nadel. Die Wände sind warm. Das ist falsch.
+944 Zurück im offenen Tal. Die Luft ist hier weicher.
+945 Die Urquelle. Die Wände schwitzen. Irgendwo darunter atmet Wasser.
+946 Die Windheide. Der Wind kommt vom Meer und hört nie auf. Nichts wächst höher als dein Knie, außer den Dornen, und die lehnen sich von ihm weg.
+947 Das Fenn. Der Boden gibt bei jedem Schritt ein wenig nach, und der Nebel hebt sich nie ganz. Bleib auf den alten Bohlen, wenn du kannst.
+948 Hügelgrabschrein
+949 Kirchenschiffschrein
+950 Bergmannsschrein
+951 Letzter Schrein
+952 Wegrandschrein
+953 Hirschschrein
+954 Weiherschrein
+955 Hügelschrein
+956 Einsamer Schrein
+957 Brandschrein
+958 Kapellenschrein
+959 Truecolor
+960 Ton: Musik und Geräusche.
+961 Ton: nur Geräusche.
+962 Ton: aus.
+963 Kein Ton: kein Audiogerät gefunden.
+965 Lautstärke: {}/10.
+967 Wirklich gehen? Nichts wird gespeichert. Nochmal [Q]
+968 PAUSE   [P] weiter
+969 PAUSE
+970 [Esc] zurück
+971 [E] weiter
+972 C Farben   V Ton   , / . Lautstärke   + / - Helligkeit
+973 P Pause   Esc Gespräch überspringen   Q Ende (fragt einmal nach)
+
+# Forms: German articles and cases. nom/acc/at: with the article.
+@shade|nom = der Schemen
+@shade|acc = den Schemen
+@hollowed one|nom = der Ausgehöhlte
+@hollowed one|acc = den Ausgehöhlten
+@spawn of Ysh|nom = die Brut von Ysh
+@spawn of Ysh|acc = die Brut von Ysh
+@barrow wight|nom = der Grabunhold
+@barrow wight|acc = den Grabunhold
+@drowned one|nom = der Ertrunkene
+@drowned one|acc = den Ertrunkenen
+@mine crawler|nom = der Stollenkriecher
+@mine crawler|acc = den Stollenkriecher
+@Antlered Man|nom = der Geweihmann
+@Antlered Man|acc = den Geweihmann
+@shrine mimic|nom = der falsche Schrein
+@shrine mimic|acc = den falschen Schrein
+@Barrow King|nom = der Grabkönig
+@Barrow King|acc = den Grabkönig
+@Mother of the Mere|nom = die Mutter des Weihers
+@Mother of the Mere|acc = die Mutter des Weihers
+@Burrower|nom = der Wühler
+@Burrower|acc = den Wühler
+@deer|nom = das Reh
+@deer|acc = das Reh
+@rabbit|nom = der Hase
+@rabbit|acc = den Hasen
+@fox|nom = der Fuchs
+@fox|acc = den Fuchs
+@boar|nom = der Keiler
+@boar|acc = den Keiler
+@wolf|nom = der Wolf
+@wolf|acc = den Wolf
+@bear|nom = der Bär
+@bear|acc = den Bären
+@bird|nom = der Vogel
+@bird|acc = den Vogel
+@thirsting husk|nom = die dürstende Hülle
+@thirsting husk|acc = die dürstende Hülle
+@brine leech|nom = der Salzegel
+@brine leech|acc = den Salzegel
+@ash moth|nom = die Aschenmotte
+@ash moth|acc = die Aschenmotte
+@shadow of Ysh|nom = der Schatten von Ysh
+@shadow of Ysh|acc = den Schatten von Ysh
+@Grave-Iron Blade|nom = die Grabeisenklinge
+@Grave-Iron Blade|acc = die Grabeisenklinge
+@Silver Knife|nom = das Silbermesser
+@Silver Knife|acc = das Silbermesser
+@Charon's Oar|nom = Charons Ruder
+@Charon's Oar|acc = Charons Ruder
+@Starforged Blade|nom = die Sternklinge
+@Starforged Blade|acc = die Sternklinge
+@Cooked Meat|acc = das gebratene Fleisch
+@Cooked Fish|acc = den gebratenen Fisch
+@Berries|acc = die Beeren
+@Brown Cap|acc = die Braunkappe
+@Brown Cap|a = eine Braunkappe
+@Ghost Cap|a = eine Geisterkappe
+@Morning Shrine|nom = der Morgenschrein
+@Morning Shrine|acc = den Morgenschrein
+@Morning Shrine|at = am Morgenschrein
+@Dry Shrine|nom = der Dürreschrein
+@Dry Shrine|acc = den Dürreschrein
+@Dry Shrine|at = am Dürreschrein
+@Barrow Shrine|nom = der Hügelgrabschrein
+@Barrow Shrine|acc = den Hügelgrabschrein
+@Barrow Shrine|at = am Hügelgrabschrein
+@Nave Shrine|nom = der Kirchenschiffschrein
+@Nave Shrine|acc = den Kirchenschiffschrein
+@Nave Shrine|at = am Kirchenschiffschrein
+@Miner's Shrine|nom = der Bergmannsschrein
+@Miner's Shrine|acc = den Bergmannsschrein
+@Miner's Shrine|at = am Bergmannsschrein
+@Last Shrine|nom = der Letzte Schrein
+@Last Shrine|acc = den Letzten Schrein
+@Last Shrine|at = am Letzten Schrein
+@Roadside Shrine|nom = der Wegrandschrein
+@Roadside Shrine|acc = den Wegrandschrein
+@Roadside Shrine|at = am Wegrandschrein
+@Hart's Shrine|nom = der Hirschschrein
+@Hart's Shrine|acc = den Hirschschrein
+@Hart's Shrine|at = am Hirschschrein
+@Mere Shrine|nom = der Weiherschrein
+@Mere Shrine|acc = den Weiherschrein
+@Mere Shrine|at = am Weiherschrein
+@Hill Shrine|nom = der Hügelschrein
+@Hill Shrine|acc = den Hügelschrein
+@Hill Shrine|at = am Hügelschrein
+@Lonely Shrine|nom = der Einsame Schrein
+@Lonely Shrine|acc = den Einsamen Schrein
+@Lonely Shrine|at = am Einsamen Schrein
+@Blight Shrine|nom = der Brandschrein
+@Blight Shrine|acc = den Brandschrein
+@Blight Shrine|at = am Brandschrein
+@Chapel Shrine|nom = der Kapellenschrein
+@Chapel Shrine|acc = den Kapellenschrein
+@Chapel Shrine|at = am Kapellenschrein

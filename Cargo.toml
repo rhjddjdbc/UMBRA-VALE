@@ -1,0 +1,34 @@
+[package]
+name = "umbra_vale"
+version = "1.1.6"
+edition = "2021"
+# the oldest Rust it builds with: Debian 13 has it (checked with clippy's
+# incompatible_msrv lint; the locked unicode-segmentation needs it too)
+rust-version = "1.85"
+description = "UMBRA VALE - The Dying Lantern. A dark half-block pixel-art terminal adventure."
+
+[dependencies]
+crossterm = "0.29"
+# Sound: every effect and all the music are synthesized at run time, so
+# rodio's file decoders (wav, ogg, mp3, flac) are not needed.
+rodio = { version = "0.19", default-features = false, optional = true }
+# only to keep the audio library's warnings off the screen (see audio::quiet)
+libc = { version = "0.2", optional = true }
+
+[features]
+# `cargo build --no-default-features` builds a silent game without rodio
+# (and without needing the ALSA headers on Linux).
+default = ["sound"]
+sound = ["dep:rodio", "dep:libc"]
+
+# The lighting runs per pixel every frame, so even `cargo run` (dev profile)
+# is built with optimizations. Without this the game would stutter.
+[profile.dev]
+opt-level = 2
+debug = false
+
+[profile.dev.package."*"]
+opt-level = 2
+
+[profile.release]
+opt-level = 3
