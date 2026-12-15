@@ -15,7 +15,7 @@ Play it in English, German, Russian or Spanish. Every sound and all the
 music are synthesized while you play: the game ships no sound files.
 
 **[Watch the full gameplay video, with sound (a little over a minute, MP4)](docs/gameplay.mp4)**
-&nbsp;·&nbsp; **[Listen to every sound and all the music (15 minutes, MP3)](docs/sounds.mp3)**
+&nbsp; - &nbsp; **[Listen to every sound and all the music (15 minutes, MP3)](docs/sounds.mp3)**
 ([what is where](docs/sounds.txt))
 
 | | |
